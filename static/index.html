@@ -1,0 +1,327 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover"><title>QuickShow – Movie Ticket Booking</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;700&display=swap">
+<style>
+:root{--bg:#09090b;--card:#1c2538;--ac:#f84565;--tx:#fff;--mu:#9aa3b5;--bd:#2a2f3d;color-scheme:dark;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+*{box-sizing:border-box;margin:0}html{scroll-padding-top:90px}
+body{background:radial-gradient(500px 400px at 0 30%,#4a1c2a55,transparent),var(--bg);color:var(--tx);font-family:Outfit,system-ui,sans-serif;min-height:100vh}
+button{font:inherit;cursor:pointer;border:0;color:inherit}input,select{font:inherit}
+.nav{position:sticky;top:env(safe-area-inset-top,0px);z-index:20;display:flex;align-items:center;justify-content:space-between;gap:10px;padding:14px 5vw;flex-wrap:wrap}
+.logo{font-size:26px;font-weight:700;cursor:pointer}.logo b{color:var(--ac)}
+.links{display:flex;gap:4px;background:#0c0d12cc;backdrop-filter:blur(8px);border:1px solid var(--bd);border-radius:40px;padding:10px 18px;overflow-x:auto;max-width:100%}
+.links a{padding:0 10px;font-weight:500;cursor:pointer;white-space:nowrap;font-size:15px}.links a.on{color:var(--ac)}
+.rt{display:flex;align-items:center;gap:12px}.rt input{background:#14161d;border:1px solid var(--bd);color:#fff;border-radius:20px;padding:7px 14px;width:150px}
+.btn{background:var(--ac);border-radius:30px;padding:9px 22px;font-weight:600;color:#fff}.btn.sm{padding:6px 14px;font-size:13px}.btn.gh{background:#1f2433}
+.av{width:36px;height:36px;border-radius:50%;background:linear-gradient(135deg,#6d5dfc,#f84565);display:grid;place-items:center;font-weight:700;cursor:pointer}
+.menu{position:absolute;right:5vw;top:62px;background:#14161d;border:1px solid var(--bd);border-radius:12px;padding:6px;min-width:170px}.menu a{display:block;padding:9px 12px;cursor:pointer;border-radius:8px}.menu a:hover{background:#222839}
+main{padding:0 5vw 40px}h2{font-size:20px;font-weight:600;margin:34px 0 18px}
+.hero{margin:0 -5vw;min-height:78vh;padding:140px 8vw 60px;display:flex;flex-direction:column;justify-content:flex-end;gap:14px;margin-top:-80px}
+.hero h1{font-size:clamp(38px,8vw,76px);line-height:1.02;max-width:12ch}.hero p{max-width:520px;color:#d4d8e2;line-height:1.5}.hero .m{color:#cdd2de;font-size:15px}
+.tag{display:inline-block;background:#fff;color:#000;font-weight:700;padding:2px 8px;font-size:13px;width:max-content;border-radius:3px}
+.sec{display:flex;justify-content:space-between;align-items:center}.sec a{cursor:pointer;color:var(--mu);font-size:14px}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(210px,1fr));gap:20px}
+.card{background:var(--card);border-radius:16px;padding:12px;border:1px solid #ffffff0d}
+.po{aspect-ratio:4/3;border-radius:10px;display:flex;flex-direction:column;justify-content:flex-end;padding:12px;cursor:pointer;position:relative;overflow:hidden}
+.po b{font-size:20px;line-height:1.1;text-shadow:0 2px 8px #0008}.po small{position:absolute;top:10px;left:10px;background:#0009;padding:2px 8px;border-radius:10px;font-size:11px}
+.po .hb{position:absolute;top:8px;right:8px;background:#0009;border-radius:50%;width:30px;height:30px;font-size:15px}
+.card h4{margin:12px 0 4px;font-size:16px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}.card p{color:var(--mu);font-size:13px}
+.row{display:flex;justify-content:space-between;align-items:center;margin-top:12px}.st{color:var(--mu);font-size:14px}.st:before{content:"★ ";color:var(--ac)}
+.tr{display:flex;flex-direction:column;align-items:center;gap:14px}.tr .big{width:min(100%,900px);aspect-ratio:16/9;border-radius:14px;display:grid;place-items:center;cursor:pointer;font-size:clamp(22px,5vw,46px);font-weight:700;text-align:center;padding:20px}
+.th{display:flex;gap:14px;flex-wrap:wrap;justify-content:center}.th div{width:120px;height:68px;border-radius:8px;display:grid;place-items:center;font-size:11px;text-align:center;cursor:pointer;padding:4px;opacity:.7}.th .on{opacity:1;outline:2px solid var(--ac)}
+footer{border-top:1px solid var(--bd);margin-top:70px;padding:40px 0 10px;display:flex;justify-content:space-between;gap:30px;flex-wrap:wrap;color:var(--mu);font-size:14px;line-height:2}footer p{max-width:380px;line-height:1.6}footer b{color:#fff}
+.det{display:flex;gap:40px;flex-wrap:wrap;margin-top:30px}.det .po{width:280px;aspect-ratio:2/3;cursor:default}.det>div:last-child{flex:1;min-width:260px;max-width:680px}
+.det h1{font-size:38px;margin:8px 0 12px}.det p{color:var(--mu);line-height:1.6;margin:14px 0}.lg{color:var(--ac)}.bt{display:flex;gap:12px;margin-top:20px;flex-wrap:wrap}
+.hbtn{width:44px;height:44px;border-radius:50%;background:#1f2433;font-size:18px}
+.box{background:linear-gradient(120deg,#3a1721,#1b0e13);border:1px solid #f845651f;border-radius:14px;padding:24px;margin-top:40px}
+.chips{display:flex;gap:12px;flex-wrap:wrap;margin-top:14px;align-items:center}.chip{border:1px solid #f8456566;background:transparent;border-radius:8px;padding:8px 16px;text-align:center}.chip.on{background:var(--ac)}
+.lay{display:flex;gap:30px;flex-wrap:wrap;margin-top:30px}.side{background:linear-gradient(140deg,#4a1c2a,#150b10);border-radius:14px;padding:24px;width:260px;align-self:flex-start}
+.side div{padding:10px 8px;cursor:pointer;border-radius:6px}.side .on{background:#f8456540}
+.seatw{flex:1;min-width:0;text-align:center}.scr{height:10px;width:min(100%,700px);margin:20px auto 6px;border-radius:50%/100% 100% 0 0;border-top:6px solid #8f2b3f}
+.map{overflow-x:auto;padding:20px 0}.blk{display:flex;gap:40px;justify-content:center;min-width:max-content;margin-bottom:20px;flex-direction:column;align-items:center}
+.sr{display:flex;gap:8px;margin-bottom:8px}.seat{width:32px;height:32px;border:1px solid #f8456588;background:transparent;border-radius:5px;font-size:11px;font-weight:600}
+.seat.sel{background:var(--ac)}.seat.bk{opacity:.25;cursor:not-allowed;background:#555}
+.pair{display:flex;gap:40px}.lg2{display:flex;gap:18px;justify-content:center;font-size:12px;color:var(--mu);margin-top:6px}
+.bk-i{display:flex;gap:16px;background:linear-gradient(120deg,#3a1721,#120a0e);border:1px solid #f845651f;border-radius:14px;padding:12px;margin-bottom:16px;max-width:900px;flex-wrap:wrap}
+.bk-i .po{width:160px;aspect-ratio:16/9;cursor:default;padding:8px}.bk-i .po b{font-size:13px}.bk-i .in{flex:1;min-width:180px}.bk-i .am{text-align:right;margin-left:auto;font-size:13px;color:var(--mu);line-height:1.7}.bk-i .am h3{font-size:22px;color:#fff}.bk-i .am b{color:#fff}
+.ov{position:fixed;inset:0;background:#000b;z-index:50;display:grid;place-items:center;padding:16px}.md{background:#12141b;border:1px solid var(--bd);border-radius:16px;padding:24px;width:min(420px,100%);display:flex;flex-direction:column;gap:12px}
+.md input,.fld{background:#0c0d12;border:1px solid var(--bd);color:#fff;border-radius:8px;padding:10px 12px;width:100%}.md label{display:flex;gap:8px;align-items:center;padding:8px;border:1px solid var(--bd);border-radius:8px;cursor:pointer}
+.toast{position:fixed;bottom:calc(20px + env(safe-area-inset-bottom,0px));left:50%;transform:translateX(-50%);background:var(--ac);padding:10px 20px;border-radius:30px;z-index:60;font-weight:500}
+.adm{display:flex;min-height:80vh;margin:0 -5vw}.sb{width:210px;border-right:1px solid var(--bd);padding:20px 0;flex-shrink:0}.sb .u{text-align:center;margin-bottom:20px}.sb .av{width:70px;height:70px;margin:0 auto 8px}
+.sb a{display:block;padding:12px 28px;cursor:pointer;color:var(--mu)}.sb a.on{background:#f8456522;color:var(--ac);border-right:4px solid var(--ac)}.ac{flex:1;padding:10px 4vw;min-width:0}
+.stats{display:flex;gap:16px;flex-wrap:wrap}.stats div{background:#f845651a;border:1px solid #f845652e;border-radius:10px;padding:16px 20px;min-width:180px;font-size:13px}.stats b{display:block;font-size:22px;margin-top:6px}
+.ac h1{font-size:28px;font-weight:600}.ac h1 span{color:var(--ac);text-decoration:underline}
+table{width:100%;border-collapse:collapse;font-size:14px;margin-top:10px}td,th{padding:10px;text-align:left;border-bottom:1px solid var(--bd)}th{color:var(--mu);font-weight:500}.tw{overflow-x:auto}
+.sc{display:flex;gap:14px;overflow-x:auto;padding-bottom:10px}.sc .po{width:130px;aspect-ratio:2/3;flex-shrink:0}.sc .po.on{outline:3px solid var(--ac)}.sc .po b{font-size:14px}
+@media(max-width:700px){.adm{flex-direction:column}.sb{width:auto;display:flex;overflow-x:auto;border:0}.sb .u{display:none}.sb a{padding:10px 16px;white-space:nowrap}.hero{padding:120px 6vw 50px}.rt input{width:100px}}
+.po .em{position:absolute;right:-4px;top:22px;font-size:70px;opacity:.5}.po b{position:relative}
+.hero{position:relative;overflow:hidden}.hero .em{position:absolute;right:6vw;top:16%;font-size:min(42vw,300px);opacity:.22}.hero>*{position:relative}.hero .em{position:absolute}
+.dbg{position:relative;overflow:hidden;border-radius:20px;padding:30px;margin-top:20px}.dbg .em{position:absolute;right:20px;top:-20px;font-size:260px;opacity:.15}.dbg .det{margin-top:0;position:relative}.dbg .po{box-shadow:0 10px 40px #0008}
+.tr .big{position:relative;overflow:hidden;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:14px}.big .em{position:absolute;right:4%;top:-6%;font-size:min(40vw,240px);opacity:.2}.big>*{position:relative}.big .em{position:absolute}.big small{font-size:14px;font-weight:400;opacity:.85}
+.pl{width:70px;height:70px;border-radius:50%;background:#fffe;color:#000;display:grid;place-items:center;font-size:26px}
+.th div{display:flex;flex-direction:column;justify-content:center;gap:4px;width:150px;height:84px;font-weight:600;line-height:1.1;opacity:.8}.th div span{font-size:18px}.th .on{opacity:1}
+.po svg{position:absolute;inset:0;width:100%;height:100%}.po:after{content:"";position:absolute;inset:0;background:linear-gradient(0deg,#000d,transparent 55%)}.po small,.po b{z-index:2}.po b{position:relative}
+.art{position:absolute!important;inset:0;z-index:0}.art svg{width:100%;height:100%;display:block}.art:after{content:"";position:absolute;inset:0;background:linear-gradient(0deg,#000b,transparent 70%)}.hero .art:after{background:linear-gradient(0deg,var(--bg),#0006 55%,transparent),linear-gradient(90deg,#000b,transparent 75%)}.hero>:not(.art),.big>:not(.art),.dbg>:not(.art){position:relative;z-index:1}
+
+.tabs{display:flex;gap:6px;background:#0c0d12;border-radius:10px;padding:4px}.tabs button{flex:1;padding:8px;border-radius:8px;background:transparent;color:var(--mu);font-weight:600}.tabs button.on{background:var(--ac);color:#fff}
+.err{color:#ff8a9d;font-size:13px;min-height:16px}.mu{color:var(--mu)}.demo{font-size:13px;color:var(--mu);text-align:center}.demo a{color:var(--ac);cursor:pointer}
+.btn:disabled{opacity:.6;cursor:wait}
+.md.pay{width:min(460px,100%);max-height:94vh;overflow:auto}.sum small{color:var(--mu);line-height:1.5}.amt{font-size:30px;font-weight:700;display:flex;justify-content:space-between;align-items:baseline;gap:10px;flex-wrap:wrap}.cd{font-size:13px;font-weight:500;color:#ffd36b}
+.badge{display:inline-block;padding:2px 10px;border-radius:20px;font-size:12px;font-weight:600;vertical-align:middle;margin-left:6px}.b-ok{background:#12b88622;color:#3ddbaa}.b-wait{background:#f5a52422;color:#ffc14d}.b-bad{background:#f8456522;color:#ff7a92}.b-mu{background:#ffffff14;color:var(--mu)}
+.stats.g{display:grid;grid-template-columns:repeat(auto-fill,minmax(190px,1fr))}.stats small{display:inline;font-size:12px;font-weight:400}
+.panel{background:#f845650d;border:1px solid #f845651f;border-radius:14px;padding:18px;min-width:0}.cols{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,330px),1fr));gap:18px;margin-top:18px}.panel h3{font-size:16px;font-weight:600;margin-bottom:12px}
+.chart{width:100%;height:auto;display:block}.donut{width:150px;height:150px;flex-shrink:0}
+.hb{display:grid;grid-template-columns:minmax(80px,140px) 1fr auto;gap:10px;align-items:center;font-size:13px;margin:9px 0}.hb .bar{height:8px;background:#ffffff12;border-radius:6px;overflow:hidden}.hb i{display:block;height:100%;background:linear-gradient(90deg,#f84565,#ff8a6d)}.hb span{white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.lgd{display:flex;gap:14px;flex-wrap:wrap;font-size:13px;margin-top:14px;color:var(--mu)}
+.tk{background:#fff;color:#111;border-radius:16px;overflow:hidden;width:min(380px,100%)}.tk .top{padding:20px;background:linear-gradient(135deg,#f84565,#6d5dfc);color:#fff}.tk .bd{padding:18px 20px;display:grid;grid-template-columns:1fr 1fr;gap:12px;font-size:13px}.tk .bd b{display:block;font-size:15px}.tk .bd small{color:#666}.tk svg.bar{width:100%;height:46px;display:block;margin:6px 0 4px}.tk .cut{border-top:2px dashed #ccc;margin:0 14px}
+.ld{padding:60px 0;text-align:center;color:var(--mu);line-height:2}
+.tw table{min-width:640px}select.fld option{background:#12141b}.ac h1{margin-top:10px}.ac h2{font-size:18px}
+button:disabled{cursor:not-allowed}
+@media print{body>*:not(#ov){display:none!important}.ov{position:static;background:#fff;padding:0}.md>*:not(.tk){display:none!important}.md{padding:0}}
+.sum small{display:block;margin-top:2px}.tk .bd small{display:block}
+.rc .stamp{border:2px solid #fff;border-radius:8px;padding:3px 10px;font-weight:700;font-size:13px;letter-spacing:1px;transform:rotate(-6deg)}.rc .stamp.ref{background:#fff;color:#f84565}
+.rc .tot{margin:4px 20px 14px;background:#f4f4f6;border-radius:10px;padding:12px 14px;font-size:13px}.rc .tot>div{display:flex;justify-content:space-between}.rc .tot .g{font-size:17px;font-weight:700;margin-top:8px}
+.rc .bd{padding:14px 20px}
+</style></head><body>
+<div id="nav"></div><div id="ov"></div><main id="v"></main>
+<script>
+const lg={H:'Hindi',E:'English',T:'Telugu',K:'Kannada',TA:'Tamil',ML:'Malayalam',MR:'Marathi',B:'Bengali',KO:'Korean',J:'Japanese',F:'French',ES:'Spanish',IT:'Italian',PT:'Portuguese',DE:'German',CN:'Chinese',AR:'Arabic'};
+const EM={Action:'💥',Thriller:'🔪',Comedy:'😂',Drama:'🎭',Romance:'💞',Horror:'👻','Sci-Fi':'🚀',Animation:'🎨',Family:'🧸',Adventure:'🧭',Crime:'🕵️',Biography:'📜',Sports:'🏆',Epic:'⚔️',Musical:'🎶',War:'🪖',Fantasy:'🐉'};
+const hs=s=>{let x=0;for(const c of s)x=(x*31+c.charCodeAt(0))%100003;return x};
+
+const rnd=z=>()=>(z=z*16807%2147483647)/2147483647;
+function art(m){const X=(window.REAL||{})[m.t];if(X&&X.p)return `<img src="${X.p}" alt="${m.t}" style="width:100%;height:100%;object-fit:cover;display:block">`;return artAI(m)}
+function artAI(m){const hh=hs(m.t),r=rnd(hh+7),h=hh%360,g=m.g.split(' | ')[0],R=(a,b)=>a+r()*(b-a),sc={Action:'m',War:'m',Epic:'m',Adventure:'m',Sports:'m',Thriller:'c',Crime:'c',Horror:'h','Sci-Fi':'s',Animation:'f',Family:'f',Fantasy:'f',Musical:'f'}[g]||'u',hsl=(a,l,t=60)=>`hsl(${(h+a)%360},${t}%,${l}%)`,
+fig=(x,y,k)=>`<g fill="#000" opacity=".85"><circle cx="${x}" cy="${y-24*k}" r="${4*k}"/><path d="M${x-6*k} ${y-18*k}h${12*k}l${4*k} ${28*k}h${-20*k}z"/></g>`,
+ridge=(y,a,l,st,pk)=>{let p='0,300';for(let x=0;x<=200;x+=st)p+=` ${x},${y-(pk?r()*a:(r()-.5)*a)}`;return `<polygon points="${p} 200,300" fill="${hsl(40,l,30)}"/>`};
+let o=`<svg viewBox="0 0 200 300" preserveAspectRatio="xMidYMid slice"><defs><linearGradient id="g${m.id}" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="${hsl(0,sc=='h'?9:22)}"/><stop offset=".65" stop-color="${hsl(30,sc=='c'||sc=='h'?18:46,70)}"/><stop offset="1" stop-color="${hsl(50,10)}"/></linearGradient></defs><rect width="200" height="300" fill="url(#g${m.id})"/>`;
+if('shf'.includes(sc))for(let i=0;i<30;i++)o+=`<circle cx="${R(0,200)}" cy="${R(0,170)}" r="${R(.4,1.3)}" fill="#fff" opacity="${R(.3,.9)}"/>`;
+const sx=R(50,150),sy=R(70,120),fx=R(45,155);
+o+=`<circle cx="${sx}" cy="${sy}" r="${R(18,32)}" fill="${sc=='h'?'#e8e6d0':hsl(40,75,72)}" opacity=".9"/>`;
+if(sc=='s')o+=`<ellipse cx="${sx}" cy="${sy}" rx="60" ry="9" fill="none" stroke="${hsl(60,80,80)}" stroke-width="2" transform="rotate(-20 ${sx} ${sy})"/>`;
+if(sc=='m'){o+=ridge(190,70,22,25,1)+ridge(225,50,14,20,1)+ridge(255,30,8,20,1)+fig(fx,238,1.4)}
+else if(sc=='c'){let x=0;while(x<200){const w=R(14,30),hgt=R(60,140);o+=`<rect x="${x}" y="${280-hgt}" width="${w}" height="${hgt}" fill="${hsl(40,7,40)}"/>`;for(let k=0;k<8;k++)o+=`<rect x="${x+R(2,w-5)}" y="${280-hgt+R(4,hgt-8)}" width="3" height="4" fill="#ffd36b" opacity=".7"/>`;x+=w+2}o+=`<rect y="262" width="200" height="40" fill="#000" opacity=".7"/>`+fig(fx,266,1.5)}
+else if(sc=='h'){o+=ridge(245,24,6,30,0);for(let i=0;i<3;i++){const x=R(20,180);o+=`<path d="M${x} 262V165M${x} 200l16-18M${x} 218l-16-20M${x} 182l-10-14" stroke="#000" stroke-width="2.5" fill="none"/>`}o+=`<rect y="215" width="200" height="30" fill="#fff" opacity=".07"/>`}
+else if(sc=='s'){o+=ridge(250,18,6,16,0)+fig(fx,255,1.3)}
+else if(sc=='f'){o+=ridge(220,26,18,20,0)+ridge(252,22,9,20,0);const x=R(40,150);o+=`<g fill="#000" opacity=".85"><rect x="${x}" y="170" width="26" height="55"/><rect x="${x-10}" y="190" width="10" height="35"/><rect x="${x+26}" y="190" width="10" height="35"/><path d="M${x-2} 170l15-26 15 26zM${x-12} 190l7-16 7 16zM${x+24} 190l7-16 7 16z"/></g>`}
+else{o+=ridge(225,34,14,20,0)+ridge(258,22,8,20,0)+fig(fx,242,1.4)+(g=='Romance'?fig(fx+14,242,1.3):'')}
+return o+'</svg>'}
+
+const playTr=(u,t)=>{const v=(u.match(/(?:youtu\.be\/|v=)([\w-]{11})/)||[])[1];if(!v)return window.open(u,'_blank');let o=document.getElementById('trm');if(o)o.remove();o=document.createElement('div');o.id='trm';o.style.cssText='position:fixed;inset:0;z-index:9999;background:#000d;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:12px;padding:16px';o.onclick=e=>{if(e.target===o)o.remove()};o.innerHTML='<div style="width:min(900px,100%);aspect-ratio:16/9;background:#000;border-radius:12px;overflow:hidden"><iframe src="https://www.youtube-nocookie.com/embed/'+v+'?autoplay=1&rel=0" title="'+t+' trailer" style="width:100%;height:100%;border:0" allow="autoplay;encrypted-media;fullscreen" allowfullscreen></iframe></div><div style="display:flex;gap:10px;flex-wrap:wrap;justify-content:center"><a href="'+u+'" target="_blank" rel="noopener" style="background:#f84565;color:#fff;padding:10px 18px;border-radius:8px;text-decoration:none;font-weight:600">▶ Open on YouTube</a><button onclick="document.getElementById(\'trm\').remove()" style="background:#1c2538;color:#fff;border:0;padding:10px 18px;border-radius:8px;font:inherit;cursor:pointer">Close</button></div>';document.body.appendChild(o)};const trl0=id=>window.open('https://www.youtube.com/results?search_query='+encodeURIComponent(mv(id).t+' official trailer'),'_blank');
+
+/* ===================== QuickShow front-end (talks to the Flask REST API) ===================== */
+const $=s=>document.querySelector(s);
+const esc=s=>String(s==null?'':s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+let M=[],ME=null,FAVS=[],CFG={cities:[],banks:[],hold_minutes:10},CI=[];
+let city='Mumbai';try{city=localStorage.getItem('qs_city')||'Mumbai'}catch(e){}
+const T={sel:[]};let Q='',D=null,TD=null,TI=0,LF='',GF='',SO='new',HI=Math.floor(Math.random()*30),SC=0,RT=0;
+const AU={mode:'login',cb:null},AB={status:'',q:''};let PB=null,PM='upi',CDT=null,BK=[];
+
+async function api(path,method='GET',body){
+  const o={method,credentials:'same-origin',headers:{}};
+  if(method!=='GET'){o.headers['Content-Type']='application/json';o.body=JSON.stringify(body||{})}
+  let r;try{r=await fetch('/api'+path,o)}catch(e){throw{status:0,message:'Cannot reach the server. Is app.py running?'}}
+  let j={};try{j=await r.json()}catch(e){}
+  if(!r.ok)throw{status:r.status,message:j.error||'Something went wrong',data:j};
+  return j}
+const fail=e=>toast(e&&e.message||'Something went wrong');
+
+/* ---------- helpers ---------- */
+const iso=n=>{const d=new Date();d.setDate(d.getDate()+n);return d.toLocaleDateString('en-CA')};
+const fd=s=>new Date(s+'T00:00').toLocaleDateString('en-IN',{weekday:'short',day:'numeric',month:'short'});
+const ft=t=>{const h=+t.slice(0,2);return String(h%12||12).padStart(2,'0')+':'+t.slice(3,5)+(h>=12?' PM':' AM')};
+const inr=n=>'₹'+Number(n||0).toLocaleString('en-IN');
+const fdt=s=>s?new Date(s.replace(' ','T')).toLocaleString('en-IN',{day:'numeric',month:'short',hour:'numeric',minute:'2-digit'}):'-';
+const THS=c=>['PVR '+c,'INOX '+c+' Mall','Cinepolis '+c+' Central','Carnival '+c+' Square'];
+const METH={upi:'UPI',card:'Card',netbanking:'Net Banking'};
+const ROWS='ABCDEFGHIJ';
+const mv=id=>M.find(m=>m.id==id);
+const bg=m=>`background:radial-gradient(circle at 85% 15%,${m.c1},transparent 65%),linear-gradient(155deg,${m.c1},${m.c2})`;
+const RL=m=>!!(window.REAL||{})[m.t],RB=m=>{const X=(window.REAL||{})[m.t];return !!(X&&X.p&&X.trailer)};
+const thb=m=>{const X=(window.REAL||{})[m.t];return X&&X.p?`background:linear-gradient(#0007,#0007),url(${X.p}) center/cover`:bg(m)};
+let LAT=[],FE=[];
+function prep(list){
+  window.REAL={};
+  M=list.map(x=>{const h=hs(x.title),gg=x.genres;
+    if(x.poster||x.trailer)window.REAL[x.title]={p:x.poster,trailer:x.trailer};
+    return{id:x.id,t:x.title,l:x.lang,g:gg.join(' | '),y:x.year,r:x.rating,e:EM[gg[0]]||'🎬',c1:`hsl(${h%360},62%,36%)`,c2:`hsl(${(h+55)%360},55%,9%)`,d:x.duration,pr:x.price,up:x.upcoming,ds:x.desc}});
+  LAT=M.filter(m=>!m.up&&+m.y>=2025).sort((a,b)=>RL(b)-RL(a)||b.y-a.y);FE=LAT.filter(RB)}
+const po=(m,x='')=>`<div class="po" style="${bg(m)}" ${x}>${art(m)}<small>${lg[m.l]}</small><b>${esc(m.t)}</b></div>`;
+const trl=id=>{const X=(window.REAL||{})[mv(id).t];if(X&&X.trailer)return playTr(X.trailer,mv(id).t);return trl0(id)};
+function toast(t){const e=document.createElement('div');e.className='toast';e.textContent=t;document.body.append(e);setTimeout(()=>e.remove(),2800)}
+const go=h=>{location.hash=h;scrollTo(0,0)};
+const goR=h=>{const same=(location.hash.slice(1)||'home')==h;go(h);if(same)render()};
+const cl=()=>{$('#ov').innerHTML='';stopCd()};
+const cc=v=>{city=v;try{localStorage.setItem('qs_city',v)}catch(e){}render()};
+const sd=()=>{const e=document.getElementById('ds');e&&e.scrollIntoView()};
+const buy=id=>{SC=1;if(location.hash=='#movie-'+id){SC=0;sd()}else go('movie-'+id)};
+const bdg=b=>b.status=='confirmed'?'<span class="badge b-ok">Paid</span>':b.status=='pending'?'<span class="badge b-wait">Payment pending</span>':b.status=='cancelled'?`<span class="badge b-bad">${b.refunded?'Refunded':'Cancelled'}</span>`:'<span class="badge b-mu">Expired</span>';
+
+/* ---------- auth ---------- */
+function login(cb){AU.cb=cb||null;AU.mode='login';authModal()}
+function authModal(err=''){const reg=AU.mode=='register';
+  $('#ov').innerHTML=`<div class="ov" onclick="if(event.target==this)cl()"><div class="md"><div class="tabs"><button class="${reg?'':'on'}" onclick="AU.mode='login';authModal()">Login</button><button class="${reg?'on':''}" onclick="AU.mode='register';authModal()">Sign up</button></div>
+  ${reg?'<input id="an" placeholder="Full name" autocomplete="name">':''}<input id="ae" type="email" placeholder="Email" autocomplete="email"><input id="ap" type="password" placeholder="Password${reg?' (min 6 characters)':''}" autocomplete="${reg?'new-password':'current-password'}" onkeydown="if(event.key=='Enter')doAuth()">
+  <div class="err" id="aer">${esc(err)}</div><button class="btn" id="abtn" onclick="doAuth()">${reg?'Create account':'Log in'}</button>
+  ${reg?'':`<div class="demo">Demo accounts: <a onclick="fillDemo('admin')">Admin</a> · <a onclick="fillDemo('user')">User</a></div>`}</div></div>`;
+  setTimeout(()=>{const f=$(reg?'#an':'#ae');f&&f.focus()},30)}
+function fillDemo(k){$('#ae').value=k=='admin'?'admin@quickshow.in':'user@quickshow.in';$('#ap').value=k=='admin'?'admin123':'user123'}
+async function doAuth(){const reg=AU.mode=='register',b=$('#abtn');b.disabled=true;
+  try{const r=await api(reg?'/register':'/login','POST',{name:reg?$('#an').value:undefined,email:$('#ae').value,password:$('#ap').value});
+    ME=r.user;FAVS=(await api('/me')).favs;cl();toast(reg?'Account created. Welcome!':'Welcome back, '+ME.name.split(' ')[0]);
+    const cb=AU.cb;AU.cb=null;await render();if(cb)cb()}
+  catch(e){authModal(e.message);}}
+async function logout(){try{await api('/logout','POST')}catch(e){}ME=null;FAVS=[];BK=[];toast('Logged out');goR('home')}
+
+/* ---------- nav ---------- */
+function nav(){const r=(location.hash.slice(1)||'home').split('-')[0],L=[['home','Home'],['movies','Movies'],['theaters','Theaters'],['releases','Releases']];if(ME)L.push(['favorites','Favorites'],['bookings','My Bookings']);
+  $('#nav').innerHTML=r=='admin'?`<div class="nav"><div class="logo" onclick="go('home')"><b>Q</b>uickShow</div><button class="btn sm gh" onclick="go('home')">← Back to site</button></div>`:
+  `<div class="nav"><div class="logo" onclick="go('home')"><b>Q</b>uickShow</div><div class="links">${L.map(l=>`<a class="${r==l[0]?'on':''}" onclick="go('${l[0]}')">${l[1]}</a>`).join('')}</div><div class="rt"><select class="fld" style="width:auto;padding:6px 10px;border-radius:20px" onchange="cc(this.value)">${CI.map(c=>`<option ${c==city?'selected':''}>${c}</option>`).join('')}</select><input id="q" placeholder="Search…" value="${esc(Q)}" oninput="Q=this.value;window.__fq=1;if(location.hash!='#movies')go('movies');else vw()">${ME?`<div class="av" onclick="mn()" title="${esc(ME.name)}">${esc(ME.name[0].toUpperCase())}</div>`:`<button class="btn" onclick="login()">Login</button>`}</div></div>`;
+  if(window.__fq){window.__fq=0;const q=$('#q');if(q){q.focus();q.setSelectionRange(q.value.length,q.value.length)}}}
+function mn(){const e=document.getElementById('mn');if(e)return e.remove();const d=document.createElement('div');d.id='mn';d.className='menu';
+  d.innerHTML=`<div style="padding:8px 12px;color:var(--mu);font-size:13px;border-bottom:1px solid var(--bd);margin-bottom:4px">${esc(ME.name)}<br>${esc(ME.email)}</div><a onclick="mn();go('bookings')">My Bookings</a><a onclick="mn();go('favorites')">Favorites</a>${ME.role=='admin'?`<a onclick="mn();go('admin')">Admin Dashboard</a>`:''}<a onclick="mn();logout()">Logout</a>`;document.body.append(d)}
+
+/* ---------- catalogue pages ---------- */
+function card(m){const f=FAVS.includes(m.id);return `<div class="card">${po(m,`onclick="go('movie-${m.id}')"`).replace('</div>',`<button class="hb" onclick="event.stopPropagation();fav(${m.id})">${f?'❤️':'🤍'}</button></div>`)}<h4>${esc(m.t)}</h4><p>${m.y} • ${m.g} • ${m.d}</p><div class="row">${m.up?'<span class="st" style="visibility:hidden"></span><span class="st" style="color:var(--mu)">Coming Soon</span>':`<button class="btn sm" onclick="buy(${m.id})">Buy Tickets</button><span class="st">${m.r||'New'}</span>`}</div></div>`}
+async function fav(id){if(!ME)return login(()=>fav(id));try{const r=await api('/favorites/'+id,'POST');r.fav?FAVS.push(id):FAVS=FAVS.filter(x=>x!=id);toast(r.fav?'Added to favorites':'Removed from favorites');render()}catch(e){fail(e)}}
+const grid=a=>a.length?`<div class="grid">${a.map(card).join('')}</div>`:'<p style="color:var(--mu)">No movies found.</p>';
+function home(){const ix=m=>{const i=LAT.indexOf(m);return i<0?999:i},
+  tr=(FE.length?[...M.filter(m=>RB(m)&&!(+m.y<2025)).sort((a,b)=>ix(a)-ix(b)).slice(0,8),...M.filter(m=>RB(m)&&+m.y<2025).slice(0,2)]:['Pathaan','RRR','Oppenheimer','Parasite','Kantara','Your Name'].map(t=>M.find(m=>m.t==t))),
+  now=(FE.length?FE:LAT).slice(0,8),f=(FE.length?FE:LAT)[HI%(FE.length||LAT.length)],Dm=TD||tr[0];
+  return `<section class="hero" style="background:linear-gradient(0deg,var(--bg),transparent 55%),${bg(f)}"><div class="art">${art(f)}</div><span class="tag">${lg[f.l].toUpperCase()}</span><h1>${esc(f.t)}</h1><div class="m">${f.g} | ${f.y} | ${f.d}</div><p>${esc(f.ds)}</p><div><button class="btn" style="padding:12px 24px" onclick="go('movie-${f.id}')">Book Tickets →</button> <button class="btn gh" style="padding:12px 24px" onclick="trl(${f.id})">▶ Watch Trailer</button></div></section>
+<div class="sec"><h2>Now Showing</h2><a onclick="go('movies')">View All →</a></div>${grid(now)}
+<h2>Trailers</h2><div class="tr"><div class="big" style="${bg(Dm)}" onclick="trl(${Dm.id})"><div class="art">${art(Dm)}</div><div class="pl">▶</div><div>${esc(Dm.t)}<br><small>Official Trailer • ${lg[Dm.l]} • ${Dm.g}</small></div></div><div class="th">${tr.map(m=>`<div class="${m.id==Dm.id?'on':''}" style="${thb(m)}" onclick="TD=mv(${m.id});vw()"><span>▶</span>${esc(m.t)}</div>`).join('')}</div></div>
+<footer><div><div class="logo"><b>Q</b>uickShow</div><p>Book tickets for your favourite Hindi, English and world cinema movies in seconds. Pick your seats, pay, and enjoy the show.</p></div><div><b>Company</b><br>Home<br>About us<br>Contact us<br>Privacy policy</div><div><b>Get in touch</b><br>+91-98765-43210<br>contact@quickshow.in</div></footer><p style="text-align:center;color:var(--mu);font-size:13px;margin-top:20px">Copyright 2026 © QuickShow. All Rights Reserved.</p>`}
+function mov(){const q=Q.toLowerCase(),SORTS={new:['Newest first',(a,b)=>(+b.y||0)-(+a.y||0)],top:['Top rated',(a,b)=>b.r-a.r],pl:['Price: low to high',(a,b)=>a.pr-b.pr],az:['A to Z',(a,b)=>a.t.localeCompare(b.t)]},
+  base=M.filter(m=>!m.up&&(!LF||m.l==LF)&&(m.t+lg[m.l]+m.g).toLowerCase().includes(q)),gs=[...new Set(base.flatMap(m=>m.g.split(' | ')))].sort(),
+  a=base.filter(m=>!GF||m.g.split(' | ').includes(GF)).sort(SORTS[SO][1]),us=[...new Set(M.map(m=>m.l))];
+  return `<h2 style="margin-top:20px">Now Showing in ${city} (${a.length})</h2><div class="chips" style="margin:0 0 12px"><button class="chip ${!LF?'on':''}" onclick="LF='';GF='';vw()">All</button>${us.map(l=>`<button class="chip ${LF==l?'on':''}" onclick="LF='${l}';GF='';vw()">${lg[l]}</button>`).join('')}</div>
+  <div class="chips" style="margin:0 0 18px"><select class="fld" style="width:auto;border-radius:20px" onchange="GF=this.value;vw()"><option value="">All genres</option>${gs.map(g=>`<option ${GF==g?'selected':''}>${esc(g)}</option>`).join('')}</select><select class="fld" style="width:auto;border-radius:20px" onchange="SO=this.value;vw()">${Object.entries(SORTS).map(([k,v])=>`<option value="${k}" ${SO==k?'selected':''}>${v[0]}</option>`).join('')}</select></div>`+grid(a)}
+const ths=()=>`<h2 style="margin-top:20px">Theaters in ${city}</h2><div class="grid">${THS(city).map((t,i)=>`<div class="card"><h4>${esc(t)}</h4><p>${city}</p><p style="margin-top:6px">${['Dolby Atmos','IMAX','4DX','Recliner'][i]} • ${4+i*2} screens</p><div class="row"><button class="btn sm" onclick="TI=${i};go('movies')">View movies</button></div></div>`).join('')}</div>`;
+const rel=()=>`<h2 style="margin-top:20px">Upcoming Releases</h2>`+grid(M.filter(m=>m.up).sort((a,b)=>(Date.parse(a.y)||9e15)-(Date.parse(b.y)||9e15)));
+const needLogin=t=>`<h2 style="margin-top:30px">Log in to see your ${t}</h2><button class="btn" style="margin-top:12px" onclick="login()">Login</button>`;
+const fvs=()=>!ME?needLogin('favorites'):`<h2 style="margin-top:20px">Your Favorite Movies</h2>`+grid(M.filter(m=>FAVS.includes(m.id)));
+
+/* ---------- movie detail & shows ---------- */
+async function detail(id){const m=mv(id);if(!m)return '<h2>Movie not found</h2>';const f=FAVS.includes(m.id),days=[0,1,2,3,4].map(iso),th=THS(city);if(typeof D!='string'||!days.includes(D))D=days[0];
+  let ts=[];if(!m.up){ts=(await api(`/movies/${id}/shows?city=${encodeURIComponent(city)}&date=${D}&th=${TI}`)).shows}
+  return `<section class="dbg" style="${bg(m)}"><div class="art">${art(m)}</div><div class="det">${po(m)}<div><div class="lg">${lg[m.l].toUpperCase()}</div><h1>${esc(m.t)}</h1><div class="st">${m.r?m.r+' User Rating':'New release'}</div><p>${esc(m.ds)}</p><div>${m.d} • ${m.g.replace(/ \| /g,', ')} • ${m.y}</div><div class="bt"><button class="btn gh" onclick="trl(${m.id})">▶ Watch Trailer</button>${m.up?'':'<button class="btn" onclick="sd()">Buy Tickets</button>'}<button class="hbtn" onclick="fav(${m.id})">${f?'❤️':'🤍'}</button></div></div></div></section>
+${m.up?'<div class="box">Booking opens soon.</div>':`<div class="box" id="ds"><b>City</b><div class="chips"><select class="fld" style="width:auto" onchange="cc(this.value)">${CI.map(c=>`<option ${c==city?'selected':''}>${c}</option>`).join('')}</select></div><b style="display:block;margin-top:22px">Theater</b><div class="chips">${th.map((t,i)=>`<button class="chip ${i==TI?'on':''}" onclick="TI=${i};vw()">${esc(t)}</button>`).join('')}</div><b style="display:block;margin-top:22px">Choose Date</b><div class="chips">${days.map(d=>`<button class="chip ${d==D?'on':''}" onclick="D='${d}';vw()">${fd(d)}</button>`).join('')}</div><b style="display:block;margin-top:22px">Available Timings</b><div class="chips">${ts.length?ts.map(x=>`<button class="btn sm" ${x.past?'disabled title="Show already started"':''} style="${x.past?'opacity:.35;cursor:not-allowed':''}" onclick="T.sel=[];go('seats-${x.id}')">${ft(x.time)} • ${inr(x.price)}<small style="opacity:.8"> · ${x.left} left</small></button>`).join(''):'<span style="color:var(--mu)">No shows at this theater on this date.</span>'}</div></div>`}
+<h2>You May Also Like</h2>${grid(M.filter(x=>!x.up&&x.id!=id&&x.l==m.l).slice(0,4))}`}
+
+/* ---------- seat selection ---------- */
+async function seats(sid){const r=await api('/shows/'+sid);T.sd=r;T.sid=sid;const tk=new Set(r.booked);T.sel=T.sel.filter(x=>!tk.has(x));return seatsHTML()}
+function seatsHTML(){const {show:s,booked,siblings}=T.sd,tk=new Set(booked),m=mv(s.movie_id);
+  const sh=l=>`<button class="seat ${tk.has(l)?'bk':T.sel.includes(l)?'sel':''}" ${tk.has(l)?'disabled':`onclick="tg('${l}')"`}>${l}</button>`,rw=r=>`<div class="sr">${[1,2,3,4,5,6,7,8,9].map(n=>sh(r+n)).join('')}</div>`;
+  const tot=T.sel.length*s.price;
+  return `<div style="margin-top:20px;color:var(--mu)">${esc(m.t)} • ${esc(s.theater)}, ${esc(s.city)} • ${fd(s.date)} • ${inr(s.price)} / seat</div><div class="lay"><div class="side"><b style="font-size:18px">Available Timings</b>${siblings.map(x=>`<div class="${x.id==s.id?'on':''}" style="${x.past?'opacity:.4':''}" onclick="${x.past?`toast('Show already started')`:`T.sel=[];go('seats-${x.id}')`}">🕒 ${ft(x.time)}</div>`).join('')}</div>
+<div class="seatw"><h2 style="margin:0">Select your seat</h2><div class="scr"></div><small style="color:var(--mu)">SCREEN SIDE</small><div class="map"><div class="blk"><div>${rw('A')}${rw('B')}</div><div class="pair"><div>${rw('C')}${rw('D')}</div><div>${rw('E')}${rw('F')}</div></div><div class="pair"><div>${rw('G')}${rw('H')}</div><div>${rw('I')}${rw('J')}</div></div></div></div>
+<div class="lg2"><span>⬜ Available</span><span style="color:var(--ac)">🟥 Selected</span><span>⬛ Booked</span></div>
+<p style="margin:16px 0">${T.sel.length?`Seats: ${T.sel.join(', ')} • Total ${inr(tot)}`:'Select your seats (max 10)'}</p><button class="btn" style="padding:12px 28px" onclick="chk()">Proceed to Checkout →</button></div></div>`}
+function tg(l){const i=T.sel.indexOf(l);if(i>=0)T.sel.splice(i,1);else if(T.sel.length<10)T.sel.push(l);else toast('Max 10 seats');$('#v').innerHTML=seatsHTML()}
+
+/* ---------- checkout & payment ---------- */
+async function chk(){if(!T.sel.length)return toast('Please select a seat first');if(!ME)return login(chk);
+  try{const r=await api('/bookings','POST',{show_id:+T.sid,seats:T.sel});PM='upi';payModal(r.booking)}
+  catch(e){fail(e);if(e.status==409||e.status==400)render()}}
+function startCd(){stopCd();const end=Date.now()+(PB.expires_in||0)*1000,tick=()=>{const el=document.getElementById('cd');if(!el)return stopCd();const s=Math.max(0,Math.round((end-Date.now())/1000));el.textContent='Seats held '+Math.floor(s/60)+':'+String(s%60).padStart(2,'0');if(!s){stopCd();cl();toast('Time is up. Your seats were released.');render()}};tick();CDT=setInterval(tick,1000)}
+function stopCd(){if(CDT){clearInterval(CDT);CDT=null}}
+function payFields(){
+  if(PM=='upi')return `<input id="pu" placeholder="yourname@okaxis" autocomplete="off" autocapitalize="off">`;
+  if(PM=='card')return `<input id="pc" inputmode="numeric" placeholder="Card number" maxlength="23" oninput="this.value=this.value.replace(/\\D/g,'').slice(0,19).replace(/(.{4})/g,'$1 ').trim()"><input id="pn" placeholder="Name on card"><div style="display:flex;gap:10px"><input id="pe" placeholder="MM/YY" maxlength="5" inputmode="numeric" oninput="let v=this.value.replace(/\\D/g,'').slice(0,4);this.value=v.length>2?v.slice(0,2)+'/'+v.slice(2):v"><input id="pv" placeholder="CVV" type="password" maxlength="4" inputmode="numeric"></div>`;
+  return `<select id="pb" class="fld"><option value="">Select your bank</option>${CFG.banks.map(b=>`<option>${esc(b)}</option>`).join('')}</select>`}
+function payModal(b,err=''){PB=b;
+  $('#ov').innerHTML=`<div class="ov" onclick="if(event.target==this)closePay(true)"><div class="md pay"><h3>Complete payment</h3>
+  <div class="sum"><b>${esc(b.title)}</b><small>${esc(b.theater)}, ${esc(b.city)}<br>${fd(b.date)}, ${ft(b.time)} • Seats ${b.seats.join(', ')}</small></div>
+  <div class="amt">${inr(b.amount)}<span id="cd" class="cd"></span></div>
+  <div class="tabs">${Object.entries(METH).map(([k,l])=>`<button class="${PM==k?'on':''}" onclick="PM='${k}';payModal(PB)">${l}</button>`).join('')}</div>${payFields()}
+  <div class="err" id="perr">${esc(err)}</div><button class="btn" id="pbtn" onclick="doPay()">Pay ${inr(b.amount)}</button><button class="btn gh" onclick="closePay(true)">Pay later</button>
+  <small class="mu">Test mode, no real money is charged. UPI: any valid ID like test@okaxis · Card: 4111 1111 1111 1111 with any future expiry and CVV · 4000 0000 0000 0002 is declined.</small></div></div>`;startCd()}
+function closePay(later){cl();if(later){toast('Seats held for '+CFG.hold_minutes+' minutes. Pay from My Bookings.');goR('bookings')}}
+async function doPay(){const btn=$('#pbtn'),er=$('#perr'),v=id=>($(id)||{}).value||'';btn.disabled=true;btn.textContent='Processing…';er.textContent='';
+  const body={method:PM,upi_id:v('#pu'),card_number:v('#pc'),card_name:v('#pn'),expiry:v('#pe'),cvv:v('#pv'),bank:v('#pb')};
+  try{const r=await api(`/bookings/${PB.id}/pay`,'POST',body);cl();T.sel=[];showTicket(r.booking,true)}
+  catch(e){if(e.status==410){cl();toast(e.message);render();return}if(e.status==409){cl();toast(e.message);goR('bookings');return}er.textContent=e.message;btn.disabled=false;btn.textContent='Pay '+inr(PB.amount)}}
+function barcode(ref){let x=0,o='';for(const ch of ref+[...ref].reverse().join('')){const c=ch.charCodeAt(0);for(let k=0;k<4;k++){const w=1+((c>>k)&3)%3;if(k%2==0)o+=`<rect x="${x}" y="0" width="${w}" height="40"/>`;x+=w+1}}return `<svg viewBox="0 0 ${x} 40" preserveAspectRatio="none" class="bar" fill="#111">${o}</svg>`}
+function showTicket(b,fresh){BK=[b,...BK.filter(x=>x.id!=b.id)];
+  $('#ov').innerHTML=`<div class="ov" onclick="if(event.target==this){cl();${fresh?"goR('bookings')":''}}"><div class="md" style="align-items:center;background:transparent;border:0;width:min(400px,100%)">${fresh?'<div style="font-size:20px;font-weight:600">🎉 Payment successful</div>':''}
+  <div class="tk"><div class="top"><small style="opacity:.85">${lg[b.lang]||''} • QUICKSHOW E-TICKET</small><div style="font-size:22px;font-weight:700;margin-top:4px">${esc(b.title)}</div></div>
+  <div class="bd"><div><small>Date</small><b>${fd(b.date)}</b></div><div><small>Time</small><b>${ft(b.time)}</b></div><div style="grid-column:1/3"><small>Theater</small><b>${esc(b.theater)}, ${esc(b.city)}</b></div><div><small>Seats</small><b>${b.seats.join(', ')}</b></div><div><small>Tickets</small><b>${b.tickets}</b></div><div><small>Amount paid</small><b>${inr(b.amount)}</b></div><div><small>Payment</small><b>${METH[b.method]||'-'}</b></div></div>
+  <div class="cut"></div><div style="padding:14px 20px 18px;text-align:center">${barcode(b.ref)}<b style="letter-spacing:3px">${b.ref}</b><br><small style="color:#666">Txn ${esc(b.txn_id||'-')}</small></div></div>
+  <div style="display:flex;gap:10px"><button class="btn" onclick="window.print()">🖨 Print</button><button class="btn gh" onclick="viewReceipt(${b.id})">🧾 Receipt</button><button class="btn gh" onclick="cl();${fresh?"goR('bookings')":''}">${fresh?'My Bookings':'Close'}</button></div></div></div>`}
+
+/* ---------- payment receipt ---------- */
+function viewReceipt(id){const b=BK.find(x=>x.id==id);if(b)showReceipt(b)}
+function showReceipt(b){const ref=b.status=='cancelled';
+  const dt=s=>fdt(s),row=(k,v)=>`<div><small>${k}</small><b>${v}</b></div>`;
+  $('#ov').innerHTML=`<div class="ov" onclick="if(event.target==this)cl()"><div class="md" style="align-items:center;background:transparent;border:0;width:min(420px,100%);max-height:96vh;overflow:auto">
+  <div class="tk rc"><div class="top" style="display:flex;justify-content:space-between;align-items:center"><div><div style="font-size:20px;font-weight:700">QuickShow</div><small style="opacity:.9">PAYMENT RECEIPT</small></div><span class="stamp ${ref?'ref':''}">${ref?'REFUNDED':'PAID'}</span></div>
+  <div class="bd">${row('Receipt no',b.receipt_no)}${row('Date',dt(b.paid_at))}${row('Billed to',esc(b.user))}${row('Email',esc(b.email))}</div><div class="cut"></div>
+  <div class="bd">${row('Booking ref',b.ref)}${row('Transaction id',esc(b.txn_id||'-'))}<div style="grid-column:1/3"><small>Payment method</small><b>${METH[b.method]||'-'}${b.pay_detail?' • '+esc(b.pay_detail):''}</b></div></div><div class="cut"></div>
+  <div class="bd"><div style="grid-column:1/3"><small>Movie</small><b>${esc(b.title)}</b></div><div style="grid-column:1/3"><small>Theater</small><b>${esc(b.theater)}, ${esc(b.city)}</b></div>${row('Show',fd(b.date)+', '+ft(b.time))}${row('Seats',b.seats.join(', '))}</div>
+  <div class="tot"><div><span>Tickets: ${b.tickets} × ${inr(b.seat_price)}</span><span>${inr(b.amount)}</span></div><div class="g"><span>Total paid</span><span>${inr(b.amount)}</span></div>${ref?`<div style="color:#f84565;font-size:12px;margin-top:6px">Refunded in full on ${dt(b.cancelled_at)}</div>`:''}</div>
+  <div style="padding:0 20px 16px;color:#777;font-size:11px;text-align:center">Computer-generated receipt. Demo project: no real payment was made.</div></div>
+  <div style="display:flex;gap:10px;flex-wrap:wrap;justify-content:center"><button class="btn" onclick="window.print()">🖨 Print</button><a class="btn gh" href="/api/bookings/${b.id}/receipt.pdf" target="_blank" style="text-decoration:none">⬇ Download PDF</a><button class="btn gh" onclick="cl()">Close</button></div></div></div>`}
+
+/* ---------- my bookings ---------- */
+async function bks(){if(!ME)return needLogin('bookings');BK=(await api('/bookings')).bookings;
+  return `<h2 style="margin-top:20px">My Bookings</h2>`+(BK.map(b=>{const m=mv(b.movie_id);return `<div class="bk-i">${po(m)}<div class="in"><h3>${esc(b.title)} ${bdg(b)}</h3><div style="color:var(--mu);margin:6px 0;font-size:14px">${esc(b.theater)}, ${esc(b.city)}<br>${fd(b.date)} at ${ft(b.time)}</div><div style="color:var(--mu);font-size:13px">Ref <b style="color:#fff;letter-spacing:1px">${b.ref}</b>${b.txn_id?' • '+esc(b.txn_id):''}${b.method?' • '+METH[b.method]:''}</div>
+  <div class="bt" style="margin-top:12px">${b.status=='confirmed'?`<button class="btn sm" onclick="viewTicket(${b.id})">View ticket</button>`:''}${b.has_receipt?`<button class="btn sm gh" onclick="viewReceipt(${b.id})">🧾 Receipt</button>`:''}${b.status=='pending'?`<button class="btn sm" onclick="payNow(${b.id})">Pay now</button>`:''}${b.can_cancel?`<button class="btn sm gh" onclick="cancelB(${b.id},'${b.status}')">${b.status=='pending'?'Cancel':'Cancel &amp; refund'}</button>`:''}</div>${b.status=='pending'?`<div class="cd" style="margin-top:8px;font-size:13px" data-exp="${Date.now()+b.expires_in*1000}"></div>`:''}</div>
+  <div class="am"><h3>${inr(b.amount)}</h3>Total Tickets: <b>${b.tickets}</b><br>Seat Number: <b>${b.seats.join(', ')}</b></div></div>`}).join('')||'<p style="color:var(--mu)">No bookings yet. Pick a movie!</p>')}
+const viewTicket=id=>showTicket(BK.find(b=>b.id==id),false);
+const payNow=id=>{PM='upi';payModal(BK.find(b=>b.id==id))};
+async function cancelB(id,st){if(!confirm(st=='pending'?'Release these seats?':'Cancel this booking? The amount will be refunded.'))return;
+  try{await api(`/bookings/${id}/cancel`,'POST');toast(st=='pending'?'Booking cancelled':'Booking cancelled. Refund initiated.');vw()}catch(e){fail(e)}}
+setInterval(()=>document.querySelectorAll('[data-exp]').forEach(el=>{const s=Math.max(0,Math.round((+el.dataset.exp-Date.now())/1000));if(!s&&!el.dataset.done){el.dataset.done=1;el.textContent='Hold expired';render();return}if(s)el.textContent='Pay within '+Math.floor(s/60)+':'+String(s%60).padStart(2,'0')+' to keep your seats'}),1000);
+
+/* ---------- admin ---------- */
+const niceMax=v=>{const p=Math.pow(10,Math.floor(Math.log10(v))),n=v/p;return (n<=1?1:n<=2?2:n<=5?5:10)*p};
+const kfmt=v=>v>=100000?(v/100000).toFixed(v%100000?1:0)+'L':v>=1000?(v/1000).toFixed(v%1000?1:0)+'k':Math.round(v);
+function barChart(rows){const W=640,H=240,L=48,B=30,T0=14,max=niceMax(Math.max(...rows.map(r=>r.revenue),1)),bw=(W-L)/rows.length;
+  let o=`<svg viewBox="0 0 ${W} ${H}" class="chart"><defs><linearGradient id="bg1" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#f84565"/><stop offset="1" stop-color="#8f2b3f"/></linearGradient></defs>`;
+  for(let i=0;i<=4;i++){const y=T0+(H-B-T0)*(1-i/4);o+=`<line x1="${L}" x2="${W}" y1="${y}" y2="${y}" stroke="#ffffff14"/><text x="${L-6}" y="${y+4}" text-anchor="end" fill="#9aa3b5" font-size="11">₹${kfmt(max*i/4)}</text>`}
+  rows.forEach((r,i)=>{const h=(H-B-T0)*r.revenue/max,x=L+i*bw+bw*.18,y=H-B-h;o+=`<rect x="${x}" y="${y}" width="${bw*.64}" height="${Math.max(h,1)}" rx="4" fill="url(#bg1)"><title>${fd(r.date)}: ${inr(r.revenue)} • ${r.bookings} bookings • ${r.tickets} tickets</title></rect>`;if(i%2==0)o+=`<text x="${x+bw*.32}" y="${H-10}" text-anchor="middle" fill="#9aa3b5" font-size="10.5">${r.date.slice(8)}/${r.date.slice(5,7)}</text>`});
+  return o+'</svg>'}
+const COLS=['#f84565','#6d5dfc','#22c3a6','#f5a524','#4aa3ff','#b45cff'];
+function donut(items){const tot=items.reduce((s,x)=>s+x.revenue,0)||1;let off=25,o='';items.forEach((x,i)=>{const p=x.revenue/tot*100;o+=`<circle r="15.9155" cx="21" cy="21" fill="none" stroke="${COLS[i%6]}" stroke-width="6" stroke-dasharray="${p} ${100-p}" stroke-dashoffset="${off}"><title>${METH[x.name]||x.name}: ${inr(x.revenue)} (${p.toFixed(0)}%)</title></circle>`;off-=p});
+  return `<svg viewBox="0 0 42 42" class="donut">${o}<text x="21" y="22.4" text-anchor="middle" fill="#fff" font-size="4.2" font-weight="700">${inr(tot)}</text></svg>`}
+function hbars(items,fmtName=x=>x){const mx=Math.max(...items.map(x=>x.revenue),1);return items.map(x=>`<div class="hb"><span title="${esc(fmtName(x.name))}">${esc(fmtName(x.name))}</span><div class="bar"><i style="width:${x.revenue/mx*100}%"></i></div><b>${inr(x.revenue)}</b></div>`).join('')||'<p class="mu">No data yet.</p>'}
+const bkTable=(rows,act)=>`<div class="tw"><table><tr><th>Ref</th><th>Customer</th><th>Movie</th><th>Show</th><th>Seats</th><th>Amount</th><th>Payment</th><th>Status</th>${act?'<th></th>':''}</tr>${rows.map(b=>`<tr><td><b>${b.ref}</b></td><td>${esc(b.user)}<br><small class="mu">${esc(b.email)}</small></td><td>${esc(b.title)}</td><td>${fd(b.date)} ${ft(b.time)}<br><small class="mu">${esc(b.city)}</small></td><td>${b.seats.join(', ')}</td><td>${inr(b.amount)}</td><td>${METH[b.method]||'-'}</td><td>${bdg(b)}</td>${act?`<td>${b.has_receipt?`<a class="btn sm gh" style="text-decoration:none" href="/api/bookings/${b.id}/receipt.pdf" target="_blank">🧾 Receipt</a> `:''}${b.can_cancel?`<button class="btn sm gh" onclick="admCancel(${b.id})">Cancel &amp; refund</button>`:''}</td>`:''}</tr>`).join('')||`<tr><td colspan="9" class="mu">No bookings found</td></tr>`}</table></div>`;
+async function admin(a){
+  if(!ME||ME.role!='admin')return `<h2 style="margin-top:30px">Admin only</h2><p class="mu">Please log in with an admin account.</p><button class="btn" style="margin-top:12px" onclick="login()">Admin login</button>`;
+  const tabs=[['admin','Dashboard'],['admin-add','Add Shows'],['admin-shows','List Shows'],['admin-bookings','List Bookings'],['admin-users','Users']],cur='admin'+(a?'-'+a:'');
+  const side=`<div class="sb"><div class="u"><div class="av">${esc(ME.name[0].toUpperCase())}</div>${esc(ME.name)}</div>${tabs.map(t=>`<a class="${t[0]==cur?'on':''}" onclick="go('${t[0]}')">${t[1]}</a>`).join('')}</div>`;let body='';
+  if(!a){const s=await api('/admin/stats'),t=s.totals,st=s.status;
+    const cards=[['Total Revenue',inr(t.revenue)],['Total Bookings',t.bookings],['Tickets Sold',t.tickets],['Total Users',t.users],["Today's Revenue",inr(t.today_revenue)+` <small class="mu">(${t.today_bookings} bookings)</small>`],['Avg Ticket Price',inr(t.avg_ticket)],['Refunded',inr(t.refunded)],['Failed Payments',t.failed_payments]];
+    body=`<h1>Admin <span>Dashboard</span></h1><div class="stats g" style="margin-top:20px">${cards.map(c=>`<div>${c[0]}<b>${c[1]}</b></div>`).join('')}</div>
+    <div class="cols"><div class="panel"><h3>Revenue – last 14 days</h3>${barChart(s.daily)}</div><div class="panel"><h3>Revenue by payment method</h3><div style="display:flex;gap:20px;align-items:center;flex-wrap:wrap">${donut(s.methods)}<div style="flex:1;min-width:140px">${s.methods.map((x,i)=>`<div class="hb" style="grid-template-columns:auto 1fr auto"><span><i style="display:inline-block;width:10px;height:10px;border-radius:3px;background:${COLS[i%6]};margin-right:8px"></i>${METH[x.name]||x.name}</span><span></span><b>${x.bookings} • ${inr(x.revenue)}</b></div>`).join('')}</div></div>
+    <div class="lgd"><span>Confirmed: <b style="color:#fff">${st.confirmed||0}</b></span><span>Pending: <b style="color:#fff">${st.pending||0}</b></span><span>Cancelled: <b style="color:#fff">${st.cancelled||0}</b></span><span>Expired: <b style="color:#fff">${st.expired||0}</b></span></div></div></div>
+    <div class="cols"><div class="panel"><h3>Top movies by revenue</h3>${hbars(s.top_movies)}</div><div class="panel"><h3>Top cities by revenue</h3>${hbars(s.top_cities)}</div><div class="panel"><h3>Revenue by language</h3>${hbars(s.languages.slice(0,6),x=>lg[x]||x)}</div></div>
+    <h2>Recent bookings</h2>${bkTable(s.recent,false)}`}
+  else if(a=='add'){const AD=T.ad||(T.ad={m:1,times:[],pr:'',city:city,th:0});if(AD.pr==='')AD.pr=mv(AD.m).pr;
+    body=`<h1>Add <span>Shows</span></h1><h2>Now Playing Movies</h2><div class="sc">${M.filter(m=>!m.up).map(m=>`<div style="${m.id==AD.m?'outline:3px solid var(--ac);':''}border-radius:10px;flex-shrink:0" onclick="T.ad.m=${m.id};T.ad.pr=${m.pr};vw()"><div class="po" style="width:130px;aspect-ratio:2/3;${bg(m)}"><div class="art">${art(m)}</div><small>${lg[m.l]}</small><b style="font-size:14px">${esc(m.t)}</b></div></div>`).join('')}</div>
+    <h2>City &amp; Theater</h2><div class="chips" style="margin:0"><select class="fld" style="max-width:220px" onchange="T.ad.city=this.value">${CI.map(c=>`<option ${c==AD.city?'selected':''}>${c}</option>`).join('')}</select><select class="fld" style="max-width:260px" onchange="T.ad.th=+this.value">${['PVR','INOX','Cinepolis','Carnival'].map((n,i)=>`<option value="${i}" ${i==AD.th?'selected':''}>${n}</option>`).join('')}</select></div>
+    <h2>Show Price (₹)</h2><input class="fld" type="number" min="50" max="5000" style="max-width:240px" value="${AD.pr}" oninput="T.ad.pr=this.value"><h2>Select Date and Time</h2>
+    <div class="chips" style="margin:0"><input class="fld" id="dt" type="datetime-local" style="max-width:240px" value="${iso(1)}T20:00"><button class="btn sm" onclick="at()">Add Time</button></div><div class="chips">${AD.times.map(t=>`<span class="chip">${fd(t.slice(0,10))} ${ft(t.slice(11))} <a style="cursor:pointer;margin-left:6px" onclick="T.ad.times=T.ad.times.filter(x=>x!='${t}');vw()">✕</a></span>`).join('')}</div><button class="btn" style="margin-top:26px" onclick="as()">Add Show</button>`}
+  else if(a=='shows'){const r=(await api('/admin/shows')).shows;
+    body=`<h1>List <span>Shows</span></h1><p class="mu" style="margin-top:6px">Shows added by admin plus any show that has bookings.</p><div class="tw"><table><tr><th>Movie</th><th>City / Theater</th><th>Date</th><th>Time</th><th>Price</th><th>Seats booked</th><th>Revenue</th><th></th></tr>${r.map(s=>`<tr><td>${esc(s.title)}</td><td>${esc(s.theater)}</td><td>${fd(s.date)}</td><td>${ft(s.time)}</td><td>${inr(s.price)}</td><td>${s.booked}</td><td>${inr(s.revenue)}</td><td>${s.custom?`<button class="btn sm gh" onclick="delShow(${s.id})">Delete</button>`:'<span class="mu">auto</span>'}</td></tr>`).join('')||'<tr><td colspan="8" class="mu">No shows yet. Use Add Shows.</td></tr>'}</table></div>`}
+  else if(a=='bookings'){const qs=`status=${encodeURIComponent(AB.status)}&q=${encodeURIComponent(AB.q)}`,r=(await api('/admin/bookings?'+qs)).bookings;
+    body=`<h1>List <span>Bookings</span></h1><div class="chips" style="margin:14px 0"><select class="fld" style="width:auto" onchange="AB.status=this.value;vw()">${[['','All statuses'],['confirmed','Paid'],['pending','Pending'],['cancelled','Cancelled / Refunded'],['expired','Expired']].map(o=>`<option value="${o[0]}" ${AB.status==o[0]?'selected':''}>${o[1]}</option>`).join('')}</select><input class="fld" style="max-width:260px" placeholder="Search ref, movie, customer…" value="${esc(AB.q)}" onkeydown="if(event.key=='Enter'){AB.q=this.value;vw()}"><a class="btn sm gh" href="/api/admin/bookings.csv?${qs}" style="text-decoration:none">⬇ Export CSV</a></div>${bkTable(r,true)}`}
+  else{const r=(await api('/admin/users')).users;
+    body=`<h1>Registered <span>Users</span></h1><div class="tw"><table><tr><th>Name</th><th>Email</th><th>Role</th><th>Joined</th><th>Bookings</th><th>Tickets</th><th>Total spent</th></tr>${r.map(u=>`<tr><td>${esc(u.name)}</td><td>${esc(u.email)}</td><td>${u.role}</td><td>${fdt(u.created_at)}</td><td>${u.bookings}</td><td>${u.tickets}</td><td>${inr(u.spent)}</td></tr>`).join('')}</table></div>`}
+  return `<div class="adm">${side}<div class="ac">${body}</div></div>`}
+function at(){const v=$('#dt').value;if(!v)return toast('Please choose a date and time');if(!T.ad.times.includes(v))T.ad.times.push(v);vw()}
+async function as(){const A=T.ad;if(!A.times.length)return toast('Add at least one show time');
+  try{await api('/admin/shows','POST',{movie_id:A.m,city:A.city,theater:A.th,price:+A.pr,times:A.times});A.times=[];toast('Show added');go('admin-shows')}catch(e){fail(e)}}
+async function delShow(id){if(!confirm('Delete this show?'))return;try{await api('/admin/shows/'+id,'DELETE');toast('Show deleted');vw()}catch(e){fail(e)}}
+async function admCancel(id){if(!confirm('Cancel this booking and refund the customer?'))return;try{await api(`/admin/bookings/${id}/cancel`,'POST');toast('Booking cancelled and refunded');vw()}catch(e){fail(e)}}
+
+/* ---------- router ---------- */
+async function vw(){const my=++RT,[r,a]=(location.hash.slice(1)||'home').split('-'),R={home,movies:mov,theaters:ths,releases:rel,favorites:fvs,bookings:bks,movie:()=>detail(a),seats:()=>seats(a),admin:()=>admin(a)};
+  let h;try{h=await (R[r]||home)()}catch(e){if(e.status==401&&r!='admin'){ME=null;nav();h=needLogin('account')}else h=`<h2 style="margin-top:30px">${esc(e.message||'Error')}</h2><button class="btn" style="margin-top:12px" onclick="go('home')">Go home</button>`}
+  if(my===RT)$('#v').innerHTML=h}
+async function render(){nav();await vw();if(SC){SC=0;setTimeout(sd,60)}}
+addEventListener('hashchange',()=>{const e=document.getElementById('mn');e&&e.remove();render()});
+(async()=>{try{const [cfg,ms,me]=await Promise.all([api('/config'),api('/movies'),api('/me')]);CFG=cfg;CI=cfg.cities;prep(ms.movies);ME=me.user;FAVS=me.favs;if(!CI.includes(city))city='Mumbai'}
+  catch(e){$('#v').innerHTML=`<div class="ld"><h2>Could not reach the server</h2><p>${esc(e.message)}</p><p>Start it with <b>python app.py</b> and open <b>http://127.0.0.1:5000</b></p></div>`;return}
+  render()})();
+
+</script></body></html>

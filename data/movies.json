@@ -1,0 +1,2227 @@
+[
+ {
+  "id": 1,
+  "title": "Pathaan",
+  "lang": "H",
+  "genres": [
+   "Action",
+   "Thriller"
+  ],
+  "year": "2023",
+  "rating": 5.9,
+  "duration": "2h 59m",
+  "price": 300,
+  "desc": "An exiled Indian spy returns to stop a ruthless mercenary who is planning a devastating attack on India.",
+  "upcoming": false,
+  "poster": "posters/pathaan.jpg",
+  "trailer": "https://youtu.be/vqu4z34wENw"
+ },
+ {
+  "id": 2,
+  "title": "Jawan",
+  "lang": "H",
+  "genres": [
+   "Action",
+   "Thriller"
+  ],
+  "year": "2023",
+  "rating": 7.0,
+  "duration": "1h 28m",
+  "price": 240,
+  "desc": "A man with a mysterious past assembles a team of women to fight corruption and injustice.",
+  "upcoming": false,
+  "poster": "posters/jawan.jpg",
+  "trailer": "https://youtu.be/k8YiqM0Y-78"
+ },
+ {
+  "id": 5,
+  "title": "Stree 2",
+  "lang": "H",
+  "genres": [
+   "Horror",
+   "Comedy"
+  ],
+  "year": "2024",
+  "rating": 7.5,
+  "duration": "2h 43m",
+  "price": 300,
+  "desc": "The town of Chanderi is haunted again, this time by a headless terror that preys on women.",
+  "upcoming": false,
+  "poster": "posters/stree-2.jpg",
+  "trailer": "https://youtu.be/VlvOgk5BHS4"
+ },
+ {
+  "id": 6,
+  "title": "Animal",
+  "lang": "H",
+  "genres": [
+   "Action",
+   "Crime"
+  ],
+  "year": "2023",
+  "rating": 6.0,
+  "duration": "1h 36m",
+  "price": 240,
+  "desc": "A son's obsessive devotion to his powerful father spirals into violence and revenge.",
+  "upcoming": false,
+  "poster": "posters/animal.jpg",
+  "trailer": "https://youtu.be/Dydmpfo68DA"
+ },
+ {
+  "id": 14,
+  "title": "Chhichhore",
+  "lang": "H",
+  "genres": [
+   "Comedy",
+   "Drama"
+  ],
+  "year": "2019",
+  "rating": 8.3,
+  "duration": "2h 57m",
+  "price": 260,
+  "desc": "A father recalls his college days to teach his son how to face failure.",
+  "upcoming": false,
+  "poster": "posters/chhichhore.jpg",
+  "trailer": "https://youtu.be/VpGlHL9SniM"
+ },
+ {
+  "id": 17,
+  "title": "Kabir Singh",
+  "lang": "H",
+  "genres": [
+   "Romance",
+   "Drama"
+  ],
+  "year": "2019",
+  "rating": 7.0,
+  "duration": "1h 20m",
+  "price": 280,
+  "desc": "A brilliant but self-destructive surgeon spirals after losing the woman he loves.",
+  "upcoming": false,
+  "poster": "posters/kabir-singh.jpg",
+  "trailer": "https://youtu.be/eq2ek0mdji4"
+ },
+ {
+  "id": 18,
+  "title": "Uri: The Surgical Strike",
+  "lang": "H",
+  "genres": [
+   "War",
+   "Action"
+  ],
+  "year": "2019",
+  "rating": 8.2,
+  "duration": "2h 41m",
+  "price": 260,
+  "desc": "India's special forces plan a covert retaliation after a deadly attack on an army base.",
+  "upcoming": false,
+  "poster": "posters/uri-the-surgical-strike.jpg",
+  "trailer": "https://youtu.be/Cg8sbRFS3zU"
+ },
+ {
+  "id": 19,
+  "title": "Gully Boy",
+  "lang": "H",
+  "genres": [
+   "Musical",
+   "Drama"
+  ],
+  "year": "2019",
+  "rating": 7.9,
+  "duration": "2h 53m",
+  "price": 260,
+  "desc": "A young man from a Mumbai slum finds his voice as a rapper.",
+  "upcoming": false,
+  "poster": "posters/gully-boy.jpg",
+  "trailer": "https://youtu.be/JfbxcD6biOk"
+ },
+ {
+  "id": 26,
+  "title": "Bhool Bhulaiyaa 2",
+  "lang": "H",
+  "genres": [
+   "Horror",
+   "Comedy"
+  ],
+  "year": "2022",
+  "rating": 5.7,
+  "duration": "2h 29m",
+  "price": 260,
+  "desc": "Two strangers get caught up in the secrets of a supposedly haunted palace.",
+  "upcoming": false,
+  "poster": "posters/bhool-bhulaiyaa-2.jpg",
+  "trailer": "https://youtu.be/P2KRKxAb2ek"
+ },
+ {
+  "id": 27,
+  "title": "Brahmastra",
+  "lang": "H",
+  "genres": [
+   "Fantasy",
+   "Action"
+  ],
+  "year": "2022",
+  "rating": 5.6,
+  "duration": "1h 32m",
+  "price": 320,
+  "desc": "A young man discovers a mysterious connection to fire and an ancient celestial weapon.",
+  "upcoming": false,
+  "poster": "posters/brahmastra.jpg",
+  "trailer": "https://youtu.be/BUjXzrgntcY"
+ },
+ {
+  "id": 28,
+  "title": "Fighter",
+  "lang": "H",
+  "genres": [
+   "Action",
+   "War"
+  ],
+  "year": "2024",
+  "rating": 6.4,
+  "duration": "2h 55m",
+  "price": 260,
+  "desc": "Elite Indian Air Force pilots team up to take on a major terrorist threat.",
+  "upcoming": false,
+  "poster": "posters/fighter.jpg",
+  "trailer": "https://youtu.be/GJ-wYUcp8Dg"
+ },
+ {
+  "id": 29,
+  "title": "Laapataa Ladies",
+  "lang": "H",
+  "genres": [
+   "Comedy",
+   "Drama"
+  ],
+  "year": "2023",
+  "rating": 8.2,
+  "duration": "2h 17m",
+  "price": 340,
+  "desc": "Two brides are accidentally swapped on a train, leading to a heartfelt comedy of errors.",
+  "upcoming": false,
+  "poster": "posters/laapataa-ladies.jpg",
+  "trailer": "https://youtu.be/sm8t7aW5_4s"
+ },
+ {
+  "id": 30,
+  "title": "12th Fail",
+  "lang": "H",
+  "genres": [
+   "Biography",
+   "Drama"
+  ],
+  "year": "2023",
+  "rating": 8.8,
+  "duration": "1h 54m",
+  "price": 280,
+  "desc": "The inspiring story of a young man who refuses to give up on becoming a civil servant.",
+  "upcoming": false,
+  "poster": "posters/12th-fail.jpg",
+  "trailer": "https://youtu.be/afEJYg0tyJ4"
+ },
+ {
+  "id": 31,
+  "title": "Munjya",
+  "lang": "H",
+  "genres": [
+   "Horror",
+   "Comedy"
+  ],
+  "year": "2024",
+  "rating": 7.0,
+  "duration": "1h 44m",
+  "price": 240,
+  "desc": "A young man's wish for love awakens a vengeful spirit in a small village.",
+  "upcoming": false,
+  "poster": "posters/munjya.jpg",
+  "trailer": "https://youtu.be/OAhD_mgWQ_U"
+ },
+ {
+  "id": 32,
+  "title": "Chhaava",
+  "lang": "H",
+  "genres": [
+   "Epic",
+   "War"
+  ],
+  "year": "2025",
+  "rating": 7.3,
+  "duration": "2h 55m",
+  "price": 260,
+  "desc": "The story of Chhatrapati Sambhaji Maharaj and his fight against the Mughal empire.",
+  "upcoming": false,
+  "poster": "posters/chhaava.jpg",
+  "trailer": "https://youtu.be/hs3w32RG8L8"
+ },
+ {
+  "id": 37,
+  "title": "RRR",
+  "lang": "T",
+  "genres": [
+   "Action",
+   "Drama"
+  ],
+  "year": "2022",
+  "rating": 7.8,
+  "duration": "1h 36m",
+  "price": 240,
+  "desc": "Two fearless revolutionaries form an unlikely friendship while fighting British rule in 1920s India.",
+  "upcoming": false,
+  "poster": "posters/rrr.jpg",
+  "trailer": "https://youtu.be/GY4BgdUSpbE"
+ },
+ {
+  "id": 40,
+  "title": "Pushpa: The Rise",
+  "lang": "T",
+  "genres": [
+   "Action",
+   "Crime"
+  ],
+  "year": "2021",
+  "rating": 7.6,
+  "duration": "2h 11m",
+  "price": 260,
+  "desc": "A laborer rises through the red sandalwood smuggling underworld.",
+  "upcoming": false,
+  "poster": "posters/pushpa-the-rise.jpg",
+  "trailer": "https://youtu.be/pKctjlxbFDQ"
+ },
+ {
+  "id": 41,
+  "title": "Pushpa 2: The Rule",
+  "lang": "T",
+  "genres": [
+   "Action",
+   "Crime"
+  ],
+  "year": "2024",
+  "rating": 6.1,
+  "duration": "1h 26m",
+  "price": 320,
+  "desc": "Pushpa Raj consolidates his power while facing a dangerous and determined rival.",
+  "upcoming": false,
+  "poster": "posters/pushpa-2-the-rule.jpg",
+  "trailer": "https://youtu.be/1kVK0MZlbI4"
+ },
+ {
+  "id": 42,
+  "title": "Kalki 2898 AD",
+  "lang": "T",
+  "genres": [
+   "Sci-Fi",
+   "Action"
+  ],
+  "year": "2024",
+  "rating": 7.0,
+  "duration": "1h 46m",
+  "price": 320,
+  "desc": "In a distant dystopian future, an ancient prophecy gathers warriors to protect an unborn child.",
+  "upcoming": false,
+  "poster": "posters/kalki-2898-ad.jpg",
+  "trailer": "https://youtu.be/aninoDcPWo4"
+ },
+ {
+  "id": 43,
+  "title": "Salaar",
+  "lang": "T",
+  "genres": [
+   "Action",
+   "Crime"
+  ],
+  "year": "2023",
+  "rating": 6.5,
+  "duration": "1h 26m",
+  "price": 280,
+  "desc": "A feared warrior returns to defend his closest friend in the violent city of Khansaar.",
+  "upcoming": false,
+  "poster": "posters/salaar.jpg",
+  "trailer": "https://youtu.be/bUR_FKt7Iso"
+ },
+ {
+  "id": 47,
+  "title": "Sita Ramam",
+  "lang": "T",
+  "genres": [
+   "Romance",
+   "War"
+  ],
+  "year": "2022",
+  "rating": 8.5,
+  "duration": "2h 39m",
+  "price": 340,
+  "desc": "A soldier's letters and a mysterious woman trace a love story from the 1960s.",
+  "upcoming": false,
+  "poster": "posters/sita-ramam.jpg",
+  "trailer": "https://youtu.be/3UKsbXQUwqw"
+ },
+ {
+  "id": 49,
+  "title": "KGF: Chapter 2",
+  "lang": "K",
+  "genres": [
+   "Action",
+   "Crime"
+  ],
+  "year": "2022",
+  "rating": 7.7,
+  "duration": "2h 11m",
+  "price": 260,
+  "desc": "Rocky takes on powerful enemies as he builds an empire around the Kolar gold fields.",
+  "upcoming": false,
+  "poster": "posters/kgf-chapter-2.jpg",
+  "trailer": "https://youtu.be/JKa05nyUmuQ"
+ },
+ {
+  "id": 50,
+  "title": "Kantara",
+  "lang": "K",
+  "genres": [
+   "Thriller",
+   "Drama"
+  ],
+  "year": "2022",
+  "rating": 8.2,
+  "duration": "1h 12m",
+  "price": 320,
+  "desc": "A village, a forest and a local deity collide in a tense struggle over land.",
+  "upcoming": false,
+  "poster": "posters/kantara.jpg",
+  "trailer": "https://youtu.be/6oKFao0aISA"
+ },
+ {
+  "id": 51,
+  "title": "777 Charlie",
+  "lang": "K",
+  "genres": [
+   "Adventure",
+   "Drama"
+  ],
+  "year": "2022",
+  "rating": 8.8,
+  "duration": "2h 33m",
+  "price": 340,
+  "desc": "A lonely factory worker's life changes when a stray dog enters it.",
+  "upcoming": false,
+  "poster": "posters/777-charlie.jpg",
+  "trailer": "https://youtu.be/phVVLlEA4OE"
+ },
+ {
+  "id": 52,
+  "title": "Vikram",
+  "lang": "TA",
+  "genres": [
+   "Action",
+   "Thriller"
+  ],
+  "year": "2022",
+  "rating": 8.3,
+  "duration": "2h 39m",
+  "price": 300,
+  "desc": "A special agent hunts a masked group behind a series of murders.",
+  "upcoming": false,
+  "poster": "posters/vikram.jpg",
+  "trailer": "https://youtu.be/NXSigiaZ0W0"
+ },
+ {
+  "id": 53,
+  "title": "Jailer",
+  "lang": "TA",
+  "genres": [
+   "Action",
+   "Comedy"
+  ],
+  "year": "2023",
+  "rating": 6.9,
+  "duration": "1h 20m",
+  "price": 280,
+  "desc": "A retired jail officer takes on the criminals who threaten his family.",
+  "upcoming": false,
+  "poster": "posters/jailer.jpg",
+  "trailer": "https://youtu.be/5VOnM0SPgB8"
+ },
+ {
+  "id": 54,
+  "title": "Master",
+  "lang": "TA",
+  "genres": [
+   "Action",
+   "Thriller"
+  ],
+  "year": "2021",
+  "rating": 7.3,
+  "duration": "1h 38m",
+  "price": 280,
+  "desc": "An alcoholic professor is sent to a juvenile school and confronts a ruthless gangster.",
+  "upcoming": false,
+  "poster": "posters/master.jpg",
+  "trailer": "https://youtu.be/1_iUFT3nWHk"
+ },
+ {
+  "id": 55,
+  "title": "Leo",
+  "lang": "TA",
+  "genres": [
+   "Action",
+   "Thriller"
+  ],
+  "year": "2023",
+  "rating": 6.7,
+  "duration": "1h 38m",
+  "price": 240,
+  "desc": "A mild-mannered cafe owner's peaceful life is shattered by a violent past.",
+  "upcoming": false,
+  "poster": "posters/leo.webp",
+  "trailer": "https://youtu.be/FZYhL_bVQUQ"
+ },
+ {
+  "id": 56,
+  "title": "Asuran",
+  "lang": "TA",
+  "genres": [
+   "Action",
+   "Drama"
+  ],
+  "year": "2019",
+  "rating": 8.4,
+  "duration": "1h 40m",
+  "price": 320,
+  "desc": "A farmer will do whatever it takes to protect his family from a powerful landlord.",
+  "upcoming": false,
+  "poster": "posters/asuran.jpg",
+  "trailer": "https://youtu.be/vOCM9wztBYQ"
+ },
+ {
+  "id": 58,
+  "title": "Ponniyin Selvan: I",
+  "lang": "TA",
+  "genres": [
+   "Epic",
+   "Adventure"
+  ],
+  "year": "2022",
+  "rating": 7.5,
+  "duration": "1h 48m",
+  "price": 280,
+  "desc": "Palace intrigue and plots over succession drive an epic tale of the Chola empire.",
+  "upcoming": false,
+  "poster": "posters/ponniyin-selvan-1.jpg",
+  "trailer": "https://youtu.be/kwy1xpqMHsM"
+ },
+ {
+  "id": 60,
+  "title": "Kaithi",
+  "lang": "TA",
+  "genres": [
+   "Action",
+   "Thriller"
+  ],
+  "year": "2019",
+  "rating": 8.3,
+  "duration": "2h 35m",
+  "price": 260,
+  "desc": "A recently released prisoner has one night to help poisoned policemen reach safety.",
+  "upcoming": false,
+  "poster": "posters/kaithi.jpg",
+  "trailer": "https://youtu.be/AQSwPdQo614"
+ },
+ {
+  "id": 61,
+  "title": "Maharaja",
+  "lang": "TA",
+  "genres": [
+   "Crime",
+   "Thriller"
+  ],
+  "year": "2024",
+  "rating": 8.4,
+  "duration": "2h 27m",
+  "price": 260,
+  "desc": "A barber's complaint about a missing item unravels a twisty tale of revenge.",
+  "upcoming": false,
+  "poster": "posters/maharaja.jpg",
+  "trailer": "https://youtu.be/Otcr-vRuaQs"
+ },
+ {
+  "id": 64,
+  "title": "Manjummel Boys",
+  "lang": "ML",
+  "genres": [
+   "Adventure",
+   "Thriller"
+  ],
+  "year": "2024",
+  "rating": 8.2,
+  "duration": "2h 57m",
+  "price": 260,
+  "desc": "A group of friends on a trip must save one of their own from a deadly cave.",
+  "upcoming": false,
+  "poster": "posters/manjummel-boys.jpg",
+  "trailer": "https://youtu.be/rqBuKT_8dMY"
+ },
+ {
+  "id": 69,
+  "title": "Oppenheimer",
+  "lang": "E",
+  "genres": [
+   "Biography",
+   "Drama"
+  ],
+  "year": "2023",
+  "rating": 8.3,
+  "duration": "1h 54m",
+  "price": 240,
+  "desc": "The story of the physicist who led the Manhattan Project and the consequences of his creation.",
+  "upcoming": false,
+  "poster": "posters/oppenheimer.jpg",
+  "trailer": "https://youtu.be/SdHe-JseJfQ"
+ },
+ {
+  "id": 72,
+  "title": "A Minecraft Movie",
+  "lang": "E",
+  "genres": [
+   "Family",
+   "Comedy"
+  ],
+  "year": "2025",
+  "rating": 6.5,
+  "duration": "1h 12m",
+  "price": 240,
+  "desc": "Four misfits are pulled into a cubic world and must master it to get home.",
+  "upcoming": false,
+  "poster": "posters/a-minecraft-movie.jpg",
+  "trailer": "https://youtu.be/wJO_vIDZn-I"
+ },
+ {
+  "id": 73,
+  "title": "How to Train Your Dragon",
+  "lang": "E",
+  "genres": [
+   "Action",
+   "Family"
+  ],
+  "year": "2025",
+  "rating": 7.6,
+  "duration": "2h 41m",
+  "price": 300,
+  "desc": "A young Viking befriends a dragon and challenges his village's beliefs.",
+  "upcoming": false,
+  "poster": "posters/how-to-train-your-dragon.jpg",
+  "trailer": "https://youtu.be/OWEq2Pf8qpk"
+ },
+ {
+  "id": 76,
+  "title": "Avatar: The Way of Water",
+  "lang": "E",
+  "genres": [
+   "Sci-Fi",
+   "Adventure"
+  ],
+  "year": "2022",
+  "rating": 7.6,
+  "duration": "1h 38m",
+  "price": 280,
+  "desc": "Jake Sully and his family flee to the ocean realm and confront a returning threat.",
+  "upcoming": false,
+  "poster": "posters/avatar-the-way-of-water.jpg",
+  "trailer": "https://youtu.be/d9MyW72ELq0"
+ },
+ {
+  "id": 81,
+  "title": "Top Gun: Maverick",
+  "lang": "E",
+  "genres": [
+   "Action",
+   "Drama"
+  ],
+  "year": "2022",
+  "rating": 8.2,
+  "duration": "1h 28m",
+  "price": 240,
+  "desc": "A veteran pilot trains young aviators for a perilous mission.",
+  "upcoming": false,
+  "poster": "posters/top-gun-maverick.jpg",
+  "trailer": "https://youtu.be/giXco2jaZ_4"
+ },
+ {
+  "id": 82,
+  "title": "Dune",
+  "lang": "E",
+  "genres": [
+   "Sci-Fi",
+   "Adventure"
+  ],
+  "year": "2021",
+  "rating": 8.0,
+  "duration": "2h 33m",
+  "price": 300,
+  "desc": "Paul Atreides is thrust into a battle for control of the desert planet Arrakis.",
+  "upcoming": false,
+  "poster": "posters/dune.jpg",
+  "trailer": null
+ },
+ {
+  "id": 83,
+  "title": "Dune: Part Two",
+  "lang": "E",
+  "genres": [
+   "Sci-Fi",
+   "Adventure"
+  ],
+  "year": "2024",
+  "rating": 8.5,
+  "duration": "2h 19m",
+  "price": 260,
+  "desc": "Paul joins the Fremen and seeks revenge while facing a terrible destiny.",
+  "upcoming": false,
+  "poster": "posters/dune-part-two.jpg",
+  "trailer": "https://youtu.be/Way9Dexny3w"
+ },
+ {
+  "id": 84,
+  "title": "Barbie",
+  "lang": "E",
+  "genres": [
+   "Comedy",
+   "Fantasy"
+  ],
+  "year": "2023",
+  "rating": 6.8,
+  "duration": "1h 46m",
+  "price": 320,
+  "desc": "Barbie leaves Barbieland for the real world and discovers what it means to be human.",
+  "upcoming": false,
+  "poster": "posters/barbie.jpg",
+  "trailer": "https://youtu.be/R97vOlMD7q8"
+ },
+ {
+  "id": 85,
+  "title": "Mission: Impossible - The Final Reckoning",
+  "lang": "E",
+  "genres": [
+   "Action",
+   "Adventure"
+  ],
+  "year": "2025",
+  "rating": 7.2,
+  "duration": "1h 28m",
+  "price": 240,
+  "desc": "Ethan Hunt races to stop a rogue AI that threatens the world.",
+  "upcoming": false,
+  "poster": "posters/mission-impossible-final-reckoning.jpg",
+  "trailer": "https://youtu.be/fsQgc9pCyDU"
+ },
+ {
+  "id": 88,
+  "title": "Spider-Man: No Way Home",
+  "lang": "E",
+  "genres": [
+   "Action",
+   "Adventure"
+  ],
+  "year": "2021",
+  "rating": 8.2,
+  "duration": "2h 57m",
+  "price": 300,
+  "desc": "Peter Parker asks for help to make the world forget his identity, and the multiverse cracks open.",
+  "upcoming": false,
+  "poster": "posters/spider-man-no-way-home.jpg",
+  "trailer": "https://youtu.be/JfVOs4VSpmA"
+ },
+ {
+  "id": 90,
+  "title": "Inside Out 2",
+  "lang": "E",
+  "genres": [
+   "Animation",
+   "Family"
+  ],
+  "year": "2024",
+  "rating": 7.6,
+  "duration": "2h 39m",
+  "price": 340,
+  "desc": "Riley's emotions face new, complicated feelings as she enters her teen years.",
+  "upcoming": false,
+  "poster": "posters/inside-out-2.jpg",
+  "trailer": "https://youtu.be/1KcCmKjNS8E"
+ },
+ {
+  "id": 102,
+  "title": "The Accountant²",
+  "lang": "E",
+  "genres": [
+   "Crime",
+   "Thriller"
+  ],
+  "year": "2025",
+  "rating": 7.1,
+  "duration": "2h 15m",
+  "price": 300,
+  "desc": "A murder case pushes a forensic accountant and his estranged brother to uncover a deadly conspiracy.",
+  "upcoming": false,
+  "poster": "posters/the-accountant-2.jpg",
+  "trailer": "https://youtu.be/RwXDphhQ9Tg"
+ },
+ {
+  "id": 103,
+  "title": "Sinners",
+  "lang": "E",
+  "genres": [
+   "Horror",
+   "Thriller"
+  ],
+  "year": "2025",
+  "rating": 7.5,
+  "duration": "2h 23m",
+  "price": 300,
+  "desc": "Twin brothers return to their Mississippi hometown only to find a deeper evil waiting.",
+  "upcoming": false,
+  "poster": "posters/sinners.jpg",
+  "trailer": "https://youtu.be/bKGxHflevuk"
+ },
+ {
+  "id": 104,
+  "title": "Final Destination Bloodlines",
+  "lang": "E",
+  "genres": [
+   "Horror",
+   "Thriller"
+  ],
+  "year": "2025",
+  "rating": 7.0,
+  "duration": "1h 16m",
+  "price": 240,
+  "desc": "A college student's recurring nightmare reveals that Death has long had a design on her family.",
+  "upcoming": false,
+  "poster": "posters/final-destination-bloodlines.jpg",
+  "trailer": "https://youtu.be/UWMzKXsY9A4"
+ },
+ {
+  "id": 105,
+  "title": "Lilo & Stitch",
+  "lang": "E",
+  "genres": [
+   "Family",
+   "Comedy"
+  ],
+  "year": "2025",
+  "rating": 7.0,
+  "duration": "2h 39m",
+  "price": 300,
+  "desc": "A lonely Hawaiian girl befriends a mischievous alien.",
+  "upcoming": false,
+  "poster": "posters/lilo-and-stitch.jpg",
+  "trailer": "https://youtu.be/VWqJifMMgZE"
+ },
+ {
+  "id": 106,
+  "title": "Thunderbolts*",
+  "lang": "E",
+  "genres": [
+   "Action",
+   "Adventure"
+  ],
+  "year": "2025",
+  "rating": 7.4,
+  "duration": "1h 16m",
+  "price": 240,
+  "desc": "A team of misfit antiheroes is thrown into a dangerous mission.",
+  "upcoming": false,
+  "poster": "posters/thunderbolts.jpg",
+  "trailer": "https://youtu.be/XerphmT2HI4"
+ },
+ {
+  "id": 107,
+  "title": "Superman",
+  "lang": "E",
+  "genres": [
+   "Action",
+   "Sci-Fi"
+  ],
+  "year": "2025",
+  "rating": 7.1,
+  "duration": "2h 31m",
+  "price": 340,
+  "desc": "Superman balances his Kryptonian heritage with his human upbringing in a new chapter.",
+  "upcoming": false,
+  "poster": "posters/superman.jpg",
+  "trailer": "https://youtu.be/y2dfTxk58mg"
+ },
+ {
+  "id": 111,
+  "title": "Decision to Leave",
+  "lang": "KO",
+  "genres": [
+   "Thriller",
+   "Romance"
+  ],
+  "year": "2022",
+  "rating": 7.3,
+  "duration": "2h 53m",
+  "price": 340,
+  "desc": "A detective becomes entangled with the widow in a murder case he is investigating.",
+  "upcoming": false,
+  "poster": "posters/decision-to-leave.jpg",
+  "trailer": "https://youtu.be/Bmoy73lhs-s"
+ },
+ {
+  "id": 116,
+  "title": "Demon Slayer: Mugen Train",
+  "lang": "J",
+  "genres": [
+   "Animation",
+   "Action"
+  ],
+  "year": "2020",
+  "rating": 8.2,
+  "duration": "1h 48m",
+  "price": 280,
+  "desc": "Tanjiro and the Demon Slayer Corps board a train to fight a deadly demon.",
+  "upcoming": false,
+  "poster": "posters/demon-slayer-mugen-train.jpg",
+  "trailer": "https://youtu.be/ATJYac_dORw"
+ },
+ {
+  "id": 134,
+  "title": "Ramayana",
+  "lang": "H",
+  "genres": [
+   "Epic",
+   "Drama"
+  ],
+  "year": "2026",
+  "rating": 0.0,
+  "duration": "3h 15m",
+  "price": 340,
+  "desc": "Nitesh Tiwari's two-part epic of Prince Rama's exile and his quest to rescue Sita, starring Ranbir Kapoor, Sai Pallavi and Yash.",
+  "upcoming": false,
+  "poster": "posters/ramayana.jpg",
+  "trailer": "https://youtu.be/BOJw7TYH-fE"
+ },
+ {
+  "id": 141,
+  "title": "Dhurandhar",
+  "lang": "H",
+  "genres": [
+   "Action",
+   "Thriller"
+  ],
+  "year": "2025",
+  "rating": 0.0,
+  "duration": "1h 38m",
+  "price": 320,
+  "desc": "An Indian operative goes undercover in enemy territory to dismantle a terror network.",
+  "upcoming": false,
+  "poster": "posters/dhurandhar.jpg",
+  "trailer": "https://youtu.be/BKOVzHcjEIo"
+ },
+ {
+  "id": 142,
+  "title": "Dhurandhar: The Revenge",
+  "lang": "H",
+  "genres": [
+   "Action",
+   "Thriller"
+  ],
+  "year": "2026",
+  "rating": 0.0,
+  "duration": "1h 40m",
+  "price": 320,
+  "desc": "The undercover agent's mission escalates in this sequel with higher stakes.",
+  "upcoming": false,
+  "poster": "posters/dhurandhar-the-revenge.webp",
+  "trailer": "https://youtu.be/NHk7scrb_9I"
+ },
+ {
+  "id": 143,
+  "title": "Border 2",
+  "lang": "H",
+  "genres": [
+   "War",
+   "Action"
+  ],
+  "year": "2026",
+  "rating": 0.0,
+  "duration": "2h 15m",
+  "price": 260,
+  "desc": "A new generation of soldiers defends the nation in the follow-up to the classic war film.",
+  "upcoming": false,
+  "poster": "posters/border-2.jpg",
+  "trailer": "https://youtu.be/nvmc2ECk8Lo"
+ },
+ {
+  "id": 144,
+  "title": "Bhooth Bangla",
+  "lang": "H",
+  "genres": [
+   "Horror",
+   "Comedy"
+  ],
+  "year": "2026",
+  "rating": 0.0,
+  "duration": "2h 57m",
+  "price": 300,
+  "desc": "A horror comedy about a supposedly haunted house and the chaos that follows.",
+  "upcoming": false,
+  "poster": "posters/bhooth-bangla.jpg",
+  "trailer": "https://youtu.be/XW1RkKiRnsg"
+ },
+ {
+  "id": 145,
+  "title": "Drishyam 3",
+  "lang": "H",
+  "genres": [
+   "Thriller",
+   "Crime"
+  ],
+  "year": "2026",
+  "rating": 0.0,
+  "duration": "2h 59m",
+  "price": 260,
+  "desc": "Vijay Salgaonkar returns to protect his family as the past catches up with him.",
+  "upcoming": false,
+  "poster": "posters/drishyam-3.jpg",
+  "trailer": "https://youtu.be/BSZZwBaNQAA"
+ },
+ {
+  "id": 146,
+  "title": "Welcome to the Jungle",
+  "lang": "H",
+  "genres": [
+   "Comedy",
+   "Adventure"
+  ],
+  "year": "2026",
+  "rating": 0.0,
+  "duration": "1h 32m",
+  "price": 280,
+  "desc": "A madcap comedy adventure with a large ensemble cast.",
+  "upcoming": false,
+  "poster": "posters/welcome-to-the-jungle.jpg",
+  "trailer": "https://youtu.be/R704yP3dlXw"
+ },
+ {
+  "id": 147,
+  "title": "Mardaani 3",
+  "lang": "H",
+  "genres": [
+   "Crime",
+   "Thriller"
+  ],
+  "year": "2026",
+  "rating": 0.0,
+  "duration": "2h 13m",
+  "price": 340,
+  "desc": "A fearless police officer takes on another dangerous criminal network.",
+  "upcoming": false,
+  "poster": "posters/mardaani-3.jpg",
+  "trailer": "https://youtu.be/oyjEjTXmqUQ"
+ },
+ {
+  "id": 148,
+  "title": "Ikkis",
+  "lang": "H",
+  "genres": [
+   "Biography",
+   "War"
+  ],
+  "year": "2026",
+  "rating": 0.0,
+  "duration": "1h 56m",
+  "price": 320,
+  "desc": "A biographical war drama about the bravery of Second Lieutenant Arun Khetarpal.",
+  "upcoming": false,
+  "poster": "posters/ikkis.jpg",
+  "trailer": "https://youtu.be/ebAznVtYY84"
+ },
+ {
+  "id": 149,
+  "title": "Hai Jawani Toh Ishq Hona Hai",
+  "lang": "H",
+  "genres": [
+   "Romance",
+   "Comedy"
+  ],
+  "year": "2026",
+  "rating": 0.0,
+  "duration": "1h 52m",
+  "price": 240,
+  "desc": "A light-hearted romantic comedy about love and chaos.",
+  "upcoming": false,
+  "poster": "posters/hai-jawani-toh-ishq-hona-hai.jpg",
+  "trailer": "https://youtu.be/JmitizM_GKw"
+ },
+ {
+  "id": 150,
+  "title": "Cocktail 2",
+  "lang": "H",
+  "genres": [
+   "Romance",
+   "Comedy"
+  ],
+  "year": "2026",
+  "rating": 0.0,
+  "duration": "1h 54m",
+  "price": 280,
+  "desc": "A romantic comedy about modern relationships and love triangles.",
+  "upcoming": false,
+  "poster": "posters/cocktail-2.jpg",
+  "trailer": "https://youtu.be/XXxUqLHq1xg"
+ },
+ {
+  "id": 151,
+  "title": "Main Vaapas Aaunga",
+  "lang": "H",
+  "genres": [
+   "Romance",
+   "Drama"
+  ],
+  "year": "2026",
+  "rating": 0.0,
+  "duration": "1h 28m",
+  "price": 320,
+  "desc": "A romantic drama from director Imtiaz Ali about love, loss and return.",
+  "upcoming": false,
+  "poster": "posters/main-vaapas-aaunga.jpg",
+  "trailer": "https://youtu.be/PRUTWluKRW8"
+ },
+ {
+  "id": 152,
+  "title": "Saiyaara",
+  "lang": "H",
+  "genres": [
+   "Romance",
+   "Musical"
+  ],
+  "year": "2025",
+  "rating": 0.0,
+  "duration": "2h 19m",
+  "price": 260,
+  "desc": "A passionate musical love story about two young artists.",
+  "upcoming": false,
+  "poster": "posters/saiyaara.jpg",
+  "trailer": "https://youtu.be/9r-tT5IN0vg"
+ },
+ {
+  "id": 153,
+  "title": "War 2",
+  "lang": "H",
+  "genres": [
+   "Action",
+   "Thriller"
+  ],
+  "year": "2025",
+  "rating": 0.0,
+  "duration": "2h 11m",
+  "price": 300,
+  "desc": "Two top agents face off in this action-packed spy sequel.",
+  "upcoming": false,
+  "poster": "posters/war-2.jpg",
+  "trailer": "https://youtu.be/6Wy-Du0iHHU"
+ },
+ {
+  "id": 154,
+  "title": "Sitaare Zameen Par",
+  "lang": "H",
+  "genres": [
+   "Comedy",
+   "Drama"
+  ],
+  "year": "2025",
+  "rating": 0.0,
+  "duration": "2h 41m",
+  "price": 300,
+  "desc": "A hot-tempered coach trains a team of players with intellectual disabilities and learns from them.",
+  "upcoming": false,
+  "poster": "posters/sitaare-zameen-par.jpg",
+  "trailer": "https://youtu.be/YH6k5weqwy8"
+ },
+ {
+  "id": 155,
+  "title": "Housefull 5",
+  "lang": "H",
+  "genres": [
+   "Comedy",
+   "Mystery"
+  ],
+  "year": "2025",
+  "rating": 0.0,
+  "duration": "2h 57m",
+  "price": 340,
+  "desc": "A chaotic murder-mystery comedy on a luxury cruise.",
+  "upcoming": false,
+  "poster": "posters/housefull-5.jpg",
+  "trailer": "https://youtu.be/xGQuT1wm2qk"
+ },
+ {
+  "id": 156,
+  "title": "Thama",
+  "lang": "H",
+  "genres": [
+   "Horror",
+   "Comedy"
+  ],
+  "year": "2025",
+  "rating": 0.0,
+  "duration": "1h 10m",
+  "price": 280,
+  "desc": "A horror comedy love story with a supernatural twist.",
+  "upcoming": false,
+  "poster": "posters/thama.jpg",
+  "trailer": "https://youtu.be/Mod_oXpftJA"
+ },
+ {
+  "id": 157,
+  "title": "Sikandar",
+  "lang": "H",
+  "genres": [
+   "Action",
+   "Drama"
+  ],
+  "year": "2025",
+  "rating": 0.0,
+  "duration": "1h 12m",
+  "price": 280,
+  "desc": "An action drama about a powerful man who fights for the people he protects.",
+  "upcoming": false,
+  "poster": "posters/sikandar.jpg",
+  "trailer": "https://youtu.be/in6mSwNbXS0"
+ },
+ {
+  "id": 158,
+  "title": "Kantara: Chapter 1",
+  "lang": "K",
+  "genres": [
+   "Action",
+   "Epic"
+  ],
+  "year": "2025",
+  "rating": 0.0,
+  "duration": "1h 54m",
+  "price": 280,
+  "desc": "A prequel exploring the legend and origins of the sacred forest and its guardian spirits.",
+  "upcoming": false,
+  "poster": "posters/kantara-chapter-1.jpg",
+  "trailer": "https://youtu.be/6oKFao0aISA"
+ },
+ {
+  "id": 159,
+  "title": "Coolie",
+  "lang": "TA",
+  "genres": [
+   "Action",
+   "Thriller"
+  ],
+  "year": "2025",
+  "rating": 0.0,
+  "duration": "2h 33m",
+  "price": 260,
+  "desc": "A veteran with a hidden past is drawn into a dangerous smuggling network.",
+  "upcoming": false,
+  "poster": "posters/coolie.jpg",
+  "trailer": "https://youtu.be/5-qi2TGQ4a4"
+ },
+ {
+  "id": 160,
+  "title": "Lokah Chapter 1: Chandra",
+  "lang": "ML",
+  "genres": [
+   "Fantasy",
+   "Action"
+  ],
+  "year": "2025",
+  "rating": 0.0,
+  "duration": "1h 44m",
+  "price": 280,
+  "desc": "A superhero origin story rooted in Kerala folklore.",
+  "upcoming": false,
+  "poster": "posters/lokah-chapter-1.jpg",
+  "trailer": "https://youtu.be/8tyDDnJ5F_c"
+ },
+ {
+  "id": 161,
+  "title": "Mirai",
+  "lang": "T",
+  "genres": [
+   "Action",
+   "Fantasy"
+  ],
+  "year": "2025",
+  "rating": 0.0,
+  "duration": "2h 19m",
+  "price": 260,
+  "desc": "A young warrior is entrusted with a sacred power to fight a rising evil.",
+  "upcoming": false,
+  "poster": "posters/mirai.jpg",
+  "trailer": "https://youtu.be/dYnIQriEp_c"
+ },
+ {
+  "id": 162,
+  "title": "They Call Him OG",
+  "lang": "T",
+  "genres": [
+   "Action",
+   "Crime"
+  ],
+  "year": "2025",
+  "rating": 0.0,
+  "duration": "2h 15m",
+  "price": 300,
+  "desc": "A feared gangster returns to the underworld he once ruled.",
+  "upcoming": false,
+  "poster": "posters/they-call-him-og.jpg",
+  "trailer": "https://youtu.be/5DUjDPQ_0K0"
+ },
+ {
+  "id": 163,
+  "title": "F1",
+  "lang": "E",
+  "genres": [
+   "Sports",
+   "Drama"
+  ],
+  "year": "2025",
+  "rating": 0.0,
+  "duration": "2h 29m",
+  "price": 340,
+  "desc": "A veteran driver returns to Formula 1 to mentor a rookie.",
+  "upcoming": false,
+  "poster": "posters/f1.jpg",
+  "trailer": "https://youtu.be/69ffwl-8pCU"
+ },
+ {
+  "id": 164,
+  "title": "Jurassic World Rebirth",
+  "lang": "E",
+  "genres": [
+   "Sci-Fi",
+   "Adventure"
+  ],
+  "year": "2025",
+  "rating": 0.0,
+  "duration": "2h 45m",
+  "price": 260,
+  "desc": "A team travels to a remote island to retrieve DNA from the largest dinosaurs.",
+  "upcoming": false,
+  "poster": "posters/jurassic-world-rebirth.jpg",
+  "trailer": "https://youtu.be/jan5CFWs9ic"
+ },
+ {
+  "id": 166,
+  "title": "Weapons",
+  "lang": "E",
+  "genres": [
+   "Horror",
+   "Thriller"
+  ],
+  "year": "2025",
+  "rating": 0.0,
+  "duration": "1h 36m",
+  "price": 240,
+  "desc": "A town's children vanish on the same night, and suspicion falls on their teacher.",
+  "upcoming": false,
+  "poster": "posters/weapons.jpg",
+  "trailer": "https://youtu.be/OpThntO9ixc"
+ },
+ {
+  "id": 167,
+  "title": "Frankenstein",
+  "lang": "E",
+  "genres": [
+   "Horror",
+   "Drama"
+  ],
+  "year": "2025",
+  "rating": 0.0,
+  "duration": "1h 14m",
+  "price": 240,
+  "desc": "Guillermo del Toro's take on the scientist whose creation turns against him.",
+  "upcoming": false,
+  "poster": "posters/frankenstein.jpg",
+  "trailer": "https://youtu.be/8aulMPhE12g"
+ },
+ {
+  "id": 168,
+  "title": "Zootopia 2",
+  "lang": "E",
+  "genres": [
+   "Animation",
+   "Comedy"
+  ],
+  "year": "2025",
+  "rating": 0.0,
+  "duration": "2h 45m",
+  "price": 260,
+  "desc": "Rookie cop Judy Hopps and the fox Nick Wilde face a new mystery.",
+  "upcoming": false,
+  "poster": "posters/zootopia-2.jpg",
+  "trailer": "https://youtu.be/BjkIOU5PhyQ"
+ },
+ {
+  "id": 169,
+  "title": "Avatar: Fire and Ash",
+  "lang": "E",
+  "genres": [
+   "Sci-Fi",
+   "Adventure"
+  ],
+  "year": "2025",
+  "rating": 0.0,
+  "duration": "2h 33m",
+  "price": 340,
+  "desc": "The Sully family encounters a violent new Na'vi clan on Pandora.",
+  "upcoming": false,
+  "poster": "posters/avatar-fire-and-ash.jpg",
+  "trailer": "https://youtu.be/nb_fFj_0rq8"
+ },
+ {
+  "id": 170,
+  "title": "Wicked: For Good",
+  "lang": "E",
+  "genres": [
+   "Musical",
+   "Fantasy"
+  ],
+  "year": "2025",
+  "rating": 0.0,
+  "duration": "1h 58m",
+  "price": 320,
+  "desc": "Elphaba and Glinda face the consequences of their choices in Oz.",
+  "upcoming": false,
+  "poster": "posters/wicked-for-good.jpg",
+  "trailer": "https://youtu.be/R2Xubj7lazE"
+ },
+ {
+  "id": 171,
+  "title": "KPop Demon Hunters",
+  "lang": "E",
+  "genres": [
+   "Animation",
+   "Musical"
+  ],
+  "year": "2025",
+  "rating": 0.0,
+  "duration": "1h 18m",
+  "price": 240,
+  "desc": "A K-pop girl group secretly battles demons.",
+  "upcoming": false,
+  "poster": "posters/kpop-demon-hunters.jpg",
+  "trailer": "https://youtu.be/3JTVQTk36R8"
+ },
+ {
+  "id": 172,
+  "title": "Demon Slayer: Infinity Castle",
+  "lang": "J",
+  "genres": [
+   "Animation",
+   "Action"
+  ],
+  "year": "2025",
+  "rating": 0.0,
+  "duration": "1h 42m",
+  "price": 280,
+  "desc": "The Demon Slayer Corps enters a final showdown in the demons' labyrinthine fortress.",
+  "upcoming": false,
+  "poster": "posters/demon-slayer-infinity-castle.jpg",
+  "trailer": "https://youtu.be/x7uLutVRBfI"
+ },
+ {
+  "id": 173,
+  "title": "Ne Zha 2",
+  "lang": "CN",
+  "genres": [
+   "Animation",
+   "Fantasy"
+  ],
+  "year": "2025",
+  "rating": 0.0,
+  "duration": "2h 31m",
+  "price": 260,
+  "desc": "The mischievous demon child Ne Zha fights to change his fate.",
+  "upcoming": false,
+  "poster": "posters/ne-zha-2.jpg",
+  "trailer": "https://youtu.be/ETlOSBR92Fs"
+ },
+ {
+  "id": 174,
+  "title": "Spider-Man: Brand New Day",
+  "lang": "E",
+  "genres": [
+   "Action",
+   "Adventure"
+  ],
+  "year": "2026",
+  "rating": 0.0,
+  "duration": "1h 10m",
+  "price": 240,
+  "desc": "Peter Parker starts a new chapter as a street-level hero.",
+  "upcoming": false,
+  "poster": "posters/spider-man-brand-new-day.jpg",
+  "trailer": "https://youtu.be/daXaTug8rL4"
+ },
+ {
+  "id": 175,
+  "title": "The Odyssey",
+  "lang": "E",
+  "genres": [
+   "Epic",
+   "Adventure"
+  ],
+  "year": "2026",
+  "rating": 0.0,
+  "duration": "2h 27m",
+  "price": 300,
+  "desc": "Christopher Nolan adapts Homer's epic about Odysseus' long journey home.",
+  "upcoming": false,
+  "poster": "posters/the-odyssey.jpg",
+  "trailer": "https://youtu.be/AyIZ9tiiN8I"
+ },
+ {
+  "id": 176,
+  "title": "The Super Mario Galaxy Movie",
+  "lang": "E",
+  "genres": [
+   "Animation",
+   "Family"
+  ],
+  "year": "2026",
+  "rating": 0.0,
+  "duration": "1h 48m",
+  "price": 240,
+  "desc": "Mario and Luigi head to outer space for a new adventure.",
+  "upcoming": false,
+  "poster": "posters/super-mario-galaxy.jpg",
+  "trailer": "https://youtu.be/GuCejewteF8"
+ },
+ {
+  "id": 177,
+  "title": "Project Hail Mary",
+  "lang": "E",
+  "genres": [
+   "Sci-Fi",
+   "Adventure"
+  ],
+  "year": "2026",
+  "rating": 0.0,
+  "duration": "2h 19m",
+  "price": 260,
+  "desc": "A lone astronaut wakes on a mission to save Earth.",
+  "upcoming": false,
+  "poster": "posters/project-hail-mary.jpg",
+  "trailer": "https://youtu.be/m08TxIsFTRI"
+ },
+ {
+  "id": 178,
+  "title": "Michael",
+  "lang": "E",
+  "genres": [
+   "Biography",
+   "Musical"
+  ],
+  "year": "2026",
+  "rating": 0.0,
+  "duration": "1h 12m",
+  "price": 320,
+  "desc": "A biopic about Michael Jackson's rise to superstardom.",
+  "upcoming": false,
+  "poster": "posters/michael.jpg",
+  "trailer": "https://youtu.be/mbtgEE6rkxw"
+ },
+ {
+  "id": 179,
+  "title": "Obsession",
+  "lang": "E",
+  "genres": [
+   "Horror",
+   "Thriller"
+  ],
+  "year": "2026",
+  "rating": 0.0,
+  "duration": "2h 19m",
+  "price": 260,
+  "desc": "A horror film about a dangerous infatuation.",
+  "upcoming": false,
+  "poster": "posters/obsession.jpg",
+  "trailer": "https://youtu.be/gMC8kkwbIQQ"
+ },
+ {
+  "id": 180,
+  "title": "Toy Story 5",
+  "lang": "E",
+  "genres": [
+   "Animation",
+   "Family"
+  ],
+  "year": "2026",
+  "rating": 0.0,
+  "duration": "2h 21m",
+  "price": 340,
+  "desc": "Woody, Buzz and the gang face a new challenge in a changing world.",
+  "upcoming": false,
+  "poster": "posters/toy-story-5.jpg",
+  "trailer": "https://youtu.be/c51ND9Hdbw0"
+ },
+ {
+  "id": 181,
+  "title": "The King's Warden",
+  "lang": "KO",
+  "genres": [
+   "Drama",
+   "Epic"
+  ],
+  "year": "2026",
+  "rating": 0.0,
+  "duration": "1h 46m",
+  "price": 280,
+  "desc": "A deposed king and the village chief assigned to guard him form an unlikely bond.",
+  "upcoming": false,
+  "poster": "posters/the-kings-warden.jpg",
+  "trailer": "https://youtu.be/-p-DbTPG8Rw"
+ },
+ {
+  "id": 182,
+  "title": "Hope",
+  "lang": "KO",
+  "genres": [
+   "Fantasy",
+   "Thriller"
+  ],
+  "year": "2026",
+  "rating": 0.0,
+  "duration": "1h 40m",
+  "price": 280,
+  "desc": "A fantasy thriller from director Na Hong-jin.",
+  "upcoming": false,
+  "poster": "posters/hope.jpg",
+  "trailer": "https://youtu.be/5zlfPKPmAjM"
+ },
+ {
+  "id": 183,
+  "title": "My Daughter Is a Zombie",
+  "lang": "KO",
+  "genres": [
+   "Comedy",
+   "Horror"
+  ],
+  "year": "2025",
+  "rating": 0.0,
+  "duration": "1h 18m",
+  "price": 280,
+  "desc": "A father tries to protect his daughter, who has become a zombie, while keeping her secret.",
+  "upcoming": false,
+  "poster": "posters/my-daughter-is-a-zombie.jpg",
+  "trailer": "https://youtu.be/H-grngL19_o"
+ },
+ {
+  "id": 184,
+  "title": "Detective Chinatown 1900",
+  "lang": "CN",
+  "genres": [
+   "Comedy",
+   "Crime"
+  ],
+  "year": "2025",
+  "rating": 0.0,
+  "duration": "2h 11m",
+  "price": 300,
+  "desc": "The popular detective franchise goes back to San Francisco's Chinatown in 1900.",
+  "upcoming": false,
+  "poster": "posters/detective-chinatown-1900.jpg",
+  "trailer": "https://youtu.be/7M9uRxxBkU8"
+ },
+ {
+  "id": 185,
+  "title": "Creation of the Gods II: Demon Force",
+  "lang": "CN",
+  "genres": [
+   "Fantasy",
+   "Epic"
+  ],
+  "year": "2025",
+  "rating": 0.0,
+  "duration": "2h 31m",
+  "price": 300,
+  "desc": "The epic fantasy war between humans, gods and demons continues.",
+  "upcoming": false,
+  "poster": "posters/creation-of-the-gods-2.jpg",
+  "trailer": "https://youtu.be/GR1LszelGoU"
+ },
+ {
+  "id": 186,
+  "title": "Dead to Rights",
+  "lang": "CN",
+  "genres": [
+   "War",
+   "Drama"
+  ],
+  "year": "2025",
+  "rating": 0.0,
+  "duration": "1h 40m",
+  "price": 320,
+  "desc": "Ordinary people struggle to preserve evidence of wartime atrocities in Nanjing.",
+  "upcoming": false,
+  "poster": "posters/dead-to-rights.jpg",
+  "trailer": "https://youtu.be/P1U5osLzMyI"
+ },
+ {
+  "id": 187,
+  "title": "Pegasus 3",
+  "lang": "CN",
+  "genres": [
+   "Comedy",
+   "Sports"
+  ],
+  "year": "2026",
+  "rating": 0.0,
+  "duration": "2h 53m",
+  "price": 260,
+  "desc": "A fast-paced racing comedy about chasing a comeback.",
+  "upcoming": false,
+  "poster": "posters/pegasus-3.jpg",
+  "trailer": "https://youtu.be/R2TrSn8yKJA"
+ },
+ {
+  "id": 188,
+  "title": "Blades of the Guardians",
+  "lang": "CN",
+  "genres": [
+   "Action",
+   "Adventure"
+  ],
+  "year": "2026",
+  "rating": 0.0,
+  "duration": "1h 56m",
+  "price": 320,
+  "desc": "A martial arts adventure set against a vast desert backdrop.",
+  "upcoming": false,
+  "poster": "posters/blades-of-the-guardians.jpg",
+  "trailer": "https://youtu.be/pqaJDmeihoA"
+ },
+ {
+  "id": 189,
+  "title": "Hanuman Ansh",
+  "lang": "H",
+  "genres": [
+   "Biography",
+   "Drama"
+  ],
+  "year": "2026",
+  "rating": 0.0,
+  "duration": "2h 45m",
+  "price": 260,
+  "desc": "A Hindi biography and drama film from 2026. Brand new release.",
+  "upcoming": false,
+  "poster": "posters/hanuman-ansh.jpg",
+  "trailer": "https://youtu.be/YpGhCA2X3gU"
+ },
+ {
+  "id": 190,
+  "title": "Mardaani 2",
+  "lang": "H",
+  "genres": [
+   "Crime",
+   "Thriller"
+  ],
+  "year": "2019",
+  "rating": 7.0,
+  "duration": "1h 12m",
+  "price": 320,
+  "desc": "A Hindi crime and thriller film from 2019. Rated 7/10 by audiences.",
+  "upcoming": false,
+  "poster": "posters/mardaani-2.jpg",
+  "trailer": "https://youtu.be/dKeRIOA28Jk"
+ },
+ {
+  "id": 191,
+  "title": "Yeh Jawaani Hai Deewani",
+  "lang": "H",
+  "genres": [
+   "Romance",
+   "Comedy"
+  ],
+  "year": "2013",
+  "rating": 7.2,
+  "duration": "2h 40m",
+  "price": 240,
+  "desc": "A shy student joins a trip to the mountains and finds friendship, love and a choice between dreams.",
+  "upcoming": false,
+  "poster": "posters/yeh-jawaani-hai-deewani.jpg",
+  "trailer": "https://youtu.be/Rbp2XUSeUNE"
+ },
+ {
+  "id": 192,
+  "title": "Chennai Express",
+  "lang": "H",
+  "genres": [
+   "Action",
+   "Comedy"
+  ],
+  "year": "2013",
+  "rating": 6.0,
+  "duration": "2h 21m",
+  "price": 240,
+  "desc": "A man on a train to Rameswaram gets entangled with a gangster's daughter and her fierce family.",
+  "upcoming": false,
+  "poster": "posters/chennai-express.jpg",
+  "trailer": "https://youtu.be/hZGR5Sj1Bfo"
+ },
+ {
+  "id": 193,
+  "title": "Bajirao Mastani",
+  "lang": "H",
+  "genres": [
+   "History",
+   "Romance"
+  ],
+  "year": "2015",
+  "rating": 7.2,
+  "duration": "2h 38m",
+  "price": 240,
+  "desc": "The Maratha Peshwa Bajirao falls in love with Mastani, defying his court and family.",
+  "upcoming": false,
+  "poster": "posters/bajirao-mastani.jpg",
+  "trailer": "https://youtu.be/eHOc-4D7MjY"
+ },
+ {
+  "id": 194,
+  "title": "Sultan",
+  "lang": "H",
+  "genres": [
+   "Sports",
+   "Drama"
+  ],
+  "year": "2016",
+  "rating": 7.0,
+  "duration": "2h 50m",
+  "price": 240,
+  "desc": "A washed-up wrestler returns to the ring to win back his pride and the woman he loves.",
+  "upcoming": false,
+  "poster": "posters/sultan.jpg",
+  "trailer": "https://youtu.be/vU6A1jpe5k8"
+ },
+ {
+  "id": 195,
+  "title": "Padmaavat",
+  "lang": "H",
+  "genres": [
+   "History",
+   "Drama"
+  ],
+  "year": "2018",
+  "rating": 7.0,
+  "duration": "2h 44m",
+  "price": 240,
+  "desc": "A queen's beauty draws the obsession of a ruthless sultan, leading to a legendary clash.",
+  "upcoming": false,
+  "poster": "posters/padmaavat.jpg",
+  "trailer": "https://youtu.be/X_5_BLt76c0"
+ },
+ {
+  "id": 196,
+  "title": "Sanju",
+  "lang": "H",
+  "genres": [
+   "Biography",
+   "Drama"
+  ],
+  "year": "2018",
+  "rating": 7.6,
+  "duration": "2h 41m",
+  "price": 240,
+  "desc": "The turbulent life of a Bollywood star, from fame and addiction to jail and redemption.",
+  "upcoming": false,
+  "poster": "posters/sanju.jpg",
+  "trailer": "https://youtu.be/1J76wN0TPI4"
+ },
+ {
+  "id": 197,
+  "title": "Raazi",
+  "lang": "H",
+  "genres": [
+   "Thriller",
+   "Drama"
+  ],
+  "year": "2018",
+  "rating": 7.7,
+  "duration": "2h 18m",
+  "price": 240,
+  "desc": "A young Kashmiri woman marries into a Pakistani military family to spy for India.",
+  "upcoming": false,
+  "poster": "posters/raazi.jpg",
+  "trailer": "https://youtu.be/YjMSttRJrhA"
+ },
+ {
+  "id": 198,
+  "title": "Stree",
+  "lang": "H",
+  "genres": [
+   "Horror",
+   "Comedy"
+  ],
+  "year": "2018",
+  "rating": 7.5,
+  "duration": "2h 7m",
+  "price": 240,
+  "desc": "A small town is haunted by a spirit that abducts men during an annual festival.",
+  "upcoming": false,
+  "poster": "posters/stree.jpg",
+  "trailer": "https://youtu.be/gzeaGcLLl_A"
+ },
+ {
+  "id": 199,
+  "title": "Badhaai Ho",
+  "lang": "H",
+  "genres": [
+   "Comedy",
+   "Drama"
+  ],
+  "year": "2018",
+  "rating": 7.4,
+  "duration": "2h 4m",
+  "price": 240,
+  "desc": "A young man is embarrassed when his middle-aged mother becomes unexpectedly pregnant.",
+  "upcoming": false,
+  "poster": "posters/badhaai-ho.jpg",
+  "trailer": "https://youtu.be/unAljCZMQYw"
+ },
+ {
+  "id": 200,
+  "title": "Kesari",
+  "lang": "H",
+  "genres": [
+   "War",
+   "Drama"
+  ],
+  "year": "2019",
+  "rating": 7.1,
+  "duration": "2h 28m",
+  "price": 240,
+  "desc": "Twenty-one Sikh soldiers make a last stand against thousands at the Battle of Saragarhi.",
+  "upcoming": false,
+  "poster": "posters/kesari.jpg",
+  "trailer": "https://youtu.be/JFP24D15_XM"
+ },
+ {
+  "id": 201,
+  "title": "War",
+  "lang": "H",
+  "genres": [
+   "Action",
+   "Thriller"
+  ],
+  "year": "2019",
+  "rating": 6.5,
+  "duration": "2h 34m",
+  "price": 240,
+  "desc": "An elite soldier is sent to hunt down his former mentor, who has turned rogue.",
+  "upcoming": false,
+  "poster": "posters/war.jpg",
+  "trailer": "https://youtu.be/tQ0mzXRk-oM"
+ },
+ {
+  "id": 202,
+  "title": "Tanhaji: The Unsung Warrior",
+  "lang": "H",
+  "genres": [
+   "Action",
+   "History"
+  ],
+  "year": "2020",
+  "rating": 7.4,
+  "duration": "2h 15m",
+  "price": 240,
+  "desc": "Maratha commander Tanhaji Malusare leads a daring mission to recapture the Kondhana fort.",
+  "upcoming": false,
+  "poster": "posters/tanhaji.jpg",
+  "trailer": "https://youtu.be/6oRSN0EKPh4"
+ },
+ {
+  "id": 203,
+  "title": "Shershaah",
+  "lang": "H",
+  "genres": [
+   "War",
+   "Biography"
+  ],
+  "year": "2021",
+  "rating": 8.3,
+  "duration": "2h 15m",
+  "price": 240,
+  "desc": "The story of Captain Vikram Batra, a hero of the 1999 Kargil War.",
+  "upcoming": false,
+  "poster": "posters/shershaah.jpg",
+  "trailer": "https://youtu.be/Q0FTXnefVBA"
+ },
+ {
+  "id": 204,
+  "title": "Gangubai Kathiawadi",
+  "lang": "H",
+  "genres": [
+   "Crime",
+   "Drama"
+  ],
+  "year": "2022",
+  "rating": 7.0,
+  "duration": "2h 36m",
+  "price": 240,
+  "desc": "A young woman sold into Mumbai's red-light district rises to become a powerful leader.",
+  "upcoming": false,
+  "poster": "posters/gangubai-kathiawadi.jpg",
+  "trailer": "https://youtu.be/N1ZwRv3vJJY"
+ },
+ {
+  "id": 205,
+  "title": "Gadar 2",
+  "lang": "H",
+  "genres": [
+   "Action",
+   "Drama"
+  ],
+  "year": "2023",
+  "rating": 5.2,
+  "duration": "2h 50m",
+  "price": 240,
+  "desc": "Tara Singh returns to Pakistan to rescue his son in a high-voltage sequel.",
+  "upcoming": false,
+  "poster": "posters/gadar-2.jpg",
+  "trailer": "https://youtu.be/xAIBtL1nE-Q"
+ },
+ {
+  "id": 206,
+  "title": "Rocky Aur Rani Kii Prem Kahaani",
+  "lang": "H",
+  "genres": [
+   "Romance",
+   "Comedy"
+  ],
+  "year": "2023",
+  "rating": 6.7,
+  "duration": "2h 48m",
+  "price": 240,
+  "desc": "Two people from very different families swap homes to see if their love can survive.",
+  "upcoming": false,
+  "poster": "posters/rocky-aur-rani-kii-prem-kahaani.jpg",
+  "trailer": "https://youtu.be/6mdxy3zohEk"
+ },
+ {
+  "id": 207,
+  "title": "Dunki",
+  "lang": "H",
+  "genres": [
+   "Comedy",
+   "Drama"
+  ],
+  "year": "2023",
+  "rating": 6.5,
+  "duration": "2h 41m",
+  "price": 240,
+  "desc": "Friends from Punjab take a risky 'donkey flight' route to reach England.",
+  "upcoming": false,
+  "poster": "posters/dunki.jpg",
+  "trailer": "https://youtu.be/Zd69FfhBmSc"
+ },
+ {
+  "id": 208,
+  "title": "OMG 2",
+  "lang": "H",
+  "genres": [
+   "Comedy",
+   "Drama"
+  ],
+  "year": "2023",
+  "rating": 7.8,
+  "duration": "2h 36m",
+  "price": 240,
+  "desc": "A father takes on the system after his son is humiliated, raising the question of sex education.",
+  "upcoming": false,
+  "poster": "posters/omg-2.jpg",
+  "trailer": "https://youtu.be/Y6ZKXqM7HNQ"
+ },
+ {
+  "id": 209,
+  "title": "Bhaag Milkha Bhaag",
+  "lang": "H",
+  "genres": [
+   "Biography",
+   "Sports"
+  ],
+  "year": "2013",
+  "rating": 8.2,
+  "duration": "3h 6m",
+  "price": 240,
+  "desc": "The inspiring life of Milkha Singh, the Flying Sikh, from Partition refugee to athletics legend.",
+  "upcoming": false,
+  "poster": "posters/bhaag-milkha-bhaag.jpg",
+  "trailer": "https://youtu.be/WbblCMem1ME"
+ },
+ {
+  "id": 210,
+  "title": "Dhoom 3",
+  "lang": "H",
+  "genres": [
+   "Action",
+   "Thriller"
+  ],
+  "year": "2013",
+  "rating": 5.4,
+  "duration": "2h 52m",
+  "price": 240,
+  "desc": "A cop chases a masked, acrobatic thief who is targeting a Chicago bank.",
+  "upcoming": false,
+  "poster": "posters/dhoom-3.jpg",
+  "trailer": "https://youtu.be/yeF_b8EQcK0"
+ },
+ {
+  "id": 211,
+  "title": "Avengers: Doomsday",
+  "lang": "E",
+  "genres": [
+   "Action",
+   "Sci-Fi"
+  ],
+  "year": "17 Dec 2026",
+  "rating": 0.0,
+  "duration": "—",
+  "price": 280,
+  "desc": "Marvel's multiverse saga directed by the Russo brothers, with Robert Downey Jr. returning as Doctor Doom.",
+  "upcoming": true,
+  "poster": "posters/avengers-doomsday.jpg",
+  "trailer": "https://youtu.be/irVNGjRFZGk"
+ },
+ {
+  "id": 212,
+  "title": "Dune: Part Three",
+  "lang": "E",
+  "genres": [
+   "Sci-Fi",
+   "Adventure"
+  ],
+  "year": "18 Dec 2026",
+  "rating": 0.0,
+  "duration": "—",
+  "price": 280,
+  "desc": "Denis Villeneuve's concluding chapter, adapting Dune Messiah, with Timothée Chalamet and Zendaya.",
+  "upcoming": true,
+  "poster": "posters/dune-part-three.jpg",
+  "trailer": "https://youtu.be/uJqaGLmZpGo"
+ },
+ {
+  "id": 213,
+  "title": "King",
+  "lang": "H",
+  "genres": [
+   "Action",
+   "Thriller"
+  ],
+  "year": "24 Dec 2026",
+  "rating": 0.0,
+  "duration": "—",
+  "price": 320,
+  "desc": "Shah Rukh Khan leads this action thriller directed by Siddharth Anand, with Suhana Khan and Deepika Padukone.",
+  "upcoming": true,
+  "poster": "posters/king.jpg",
+  "trailer": "https://youtu.be/Uu2QK9Z9X5E"
+ },
+ {
+  "id": 214,
+  "title": "Jumanji: The Open World",
+  "lang": "E",
+  "genres": [
+   "Adventure",
+   "Comedy"
+  ],
+  "year": "25 Dec 2026",
+  "rating": 0.0,
+  "duration": "—",
+  "price": 280,
+  "desc": "The next adventure in the Jumanji franchise, arriving this Christmas.",
+  "upcoming": true,
+  "poster": "posters/jumanji-the-open-world.jpg",
+  "trailer": "https://youtu.be/QeQb-rnV71Y"
+ },
+ {
+  "id": 215,
+  "title": "Fauzi",
+  "lang": "T",
+  "genres": [
+   "Action",
+   "Drama"
+  ],
+  "year": "3 Dec 2026",
+  "rating": 0.0,
+  "duration": "—",
+  "price": 320,
+  "desc": "Prabhas stars in this period action drama directed by Hanu Raghavapudi.",
+  "upcoming": true,
+  "poster": "posters/fauzi.jpg",
+  "trailer": "https://youtu.be/PxtG6tSmPOM"
+ },
+ {
+  "id": 216,
+  "title": "Ranger",
+  "lang": "H",
+  "genres": [
+   "Action",
+   "Adventure"
+  ],
+  "year": "4 Dec 2026",
+  "rating": 0.0,
+  "duration": "—",
+  "price": 300,
+  "desc": "Ajay Devgn, Sanjay Dutt and Tamannaah Bhatia star in this action adventure directed by Jagan Shakti.",
+  "upcoming": true,
+  "poster": "posters/ranger.jpg",
+  "trailer": "https://youtu.be/EJOOFjU3pYM"
+ },
+ {
+  "id": 217,
+  "title": "Eetha",
+  "lang": "H",
+  "genres": [
+   "Drama"
+  ],
+  "year": "4 Dec 2026",
+  "rating": 0.0,
+  "duration": "—",
+  "price": 280,
+  "desc": "Shraddha Kapoor stars in this Laxman Utekar film produced by Dinesh Vijan.",
+  "upcoming": true,
+  "poster": "posters/eetha.jpg",
+  "trailer": "https://youtu.be/t3yMaCNusoU"
+ },
+ {
+  "id": 218,
+  "title": "Shakti Shalini",
+  "lang": "H",
+  "genres": [
+   "Horror",
+   "Comedy"
+  ],
+  "year": "24 Dec 2026",
+  "rating": 0.0,
+  "duration": "—",
+  "price": 280,
+  "desc": "Aneet Padda leads this horror comedy from the Maddock Horror Comedy Universe, directed by Aditya Sarpotdar.",
+  "upcoming": true,
+  "poster": "posters/shakti-shalini.jpg",
+  "trailer": "https://youtu.be/d0Rk-z8ieoY"
+ },
+ {
+  "id": 219,
+  "title": "3 Monkeys",
+  "lang": "H",
+  "genres": [
+   "Thriller"
+  ],
+  "year": "4 Dec 2026",
+  "rating": 0.0,
+  "duration": "—",
+  "price": 260,
+  "desc": "Arjun Rampal and Vishal Jethwa star in this film directed by Abbas-Mustan.",
+  "upcoming": true,
+  "poster": "posters/3-monkeys.jpg",
+  "trailer": null
+ }
+]
